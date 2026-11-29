@@ -1,6 +1,24 @@
 {
-  "updated": "2026-11-28T05:44:34Z",
+  "updated": "2026-11-29T05:44:38Z",
   "days": [
+    {
+      "date": "2026-11-29",
+      "note": "Big Tech zwischen Rente und Profit, Kapitaldeckung im Realitätscheck, Bezahlbarkeit als Machtfrage",
+      "picks": [
+        {
+          "id": "camillelogeay-interview-rentenkommission-kapitaldeckung-risiken",
+          "why": "Ein Mitglied der Rentenkommission ordnet nüchtern Chancen und Risiken der Kapitaldeckung ein – passend zur laufenden Debatte um Altersvorsorgedepot und Frühstart-Rente."
+        },
+        {
+          "id": "varoufakis-technofeudalismus-rezension-cloud-kapital-big-tech-ki",
+          "why": "Die Rezension prüft Varoufakis’ These vom Cloud-Kapital und zeigt, dass hinter Big Tech Rechenzentren und klassische Profite stehen – relevant für die Bewertung von Tech-Schwergewichten."
+        },
+        {
+          "id": "bezahlbarkeit-schwesig-heil-spd-parteivorsitz-bundesvorsitz",
+          "why": "Horizont: Wie »Bezahlbarkeit« von Mamdani bis zum SPD-Vorsitz zum politischen Leitbegriff wird – und was das für die künftige Wirtschafts- und Sozialpolitik bedeutet."
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "note": "Globale Steuerpolitik, Macht der Tech-Milliardäre und eine Gegenposition zur kapitalgedeckten Rente.",
