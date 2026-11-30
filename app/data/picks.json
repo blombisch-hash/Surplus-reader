@@ -1,6 +1,24 @@
 {
-  "updated": "2026-11-29T05:44:38Z",
+  "updated": "2026-11-30T05:44:43Z",
   "days": [
+    {
+      "date": "2026-11-30",
+      "note": "Energiepreise und Inflation, Sozialpolitik im EU-Wahlkampf und leise Kürzungen im Bundeshaushalt.",
+      "picks": [
+        {
+          "id": "ol-inflation-iran-ursachen-knappheit-ubergewinne-olkonzerne",
+          "why": "Zerlegt den Ölpreisanstieg in echte Knappheit und mögliche Übergewinne der Konzerne – hilfreicher Rahmen, um Energiepreise und Inflation im Winter einzuordnen."
+        },
+        {
+          "id": "spanien-wahl-pedro-sanchez-chancen-reichensteuer-mieten-sozialpolitik",
+          "why": "Spanien testet vor der Neuwahl Reichensteuer, höheren Mindestlohn und Mieterschutz – ein Lehrstück, ob Verteilungspolitik in der EU Wahlen gewinnt."
+        },
+        {
+          "id": "initiativen-vor-dem-aus-der-bund-spart-an-der-integration-vor-ort",
+          "why": "Horizont: Abseits der großen Haushaltsdebatte streicht der Bund ein Patenschaftsprogramm um 96 Prozent – was solche leisen Kürzungen vor Ort bedeuten."
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "note": "Big Tech zwischen Rente und Profit, Kapitaldeckung im Realitätscheck, Bezahlbarkeit als Machtfrage",
