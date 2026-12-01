@@ -1,6 +1,24 @@
 {
-  "updated": "2026-11-30T05:44:43Z",
+  "updated": "2026-12-01T05:44:43Z",
   "days": [
+    {
+      "date": "2026-12-01",
+      "note": "Löhne vs. Kapital: Lohnquote im Datenvergleich, Mitbestimmung bei Beratern und der Amazon-Streik.",
+      "picks": [
+        {
+          "id": "lohnquote-ungleichheit-einkommen-vergleich-deutschland-usa",
+          "why": "Datenvergleich USA–Deutschland: Warum Unternehmensgewinne den Löhnen davonlaufen – relevant für die Frage, woher Aktienrenditen kommen und wie lange das trägt."
+        },
+        {
+          "id": "mckinsey-betriebsraete-kuendigung-gewerkschaften",
+          "why": "Konkreter Fall aus der Beraterbranche: Wie Konzerne Betriebsratsgründungen abwehren und was das über Mitbestimmung in hochbezahlten Bürojobs verrät."
+        },
+        {
+          "id": "black-friday-amazon-streik-deutschland-verdi-union-busting",
+          "why": "Horizont: Kurze Nachricht zum Rekordstreik am umsatzstärksten Tag – die Beschäftigtenperspektive auf einen Konzern, den viele nur als Aktie kennen."
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "note": "Energiepreise und Inflation, Sozialpolitik im EU-Wahlkampf und leise Kürzungen im Bundeshaushalt.",
