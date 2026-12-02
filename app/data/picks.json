@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-01T05:44:43Z",
+  "updated": "2026-12-02T05:44:17Z",
   "days": [
+    {
+      "date": "2026-12-02",
+      "note": "Rentenfinanzierung, KI-Investitionen und was die Bevölkerung vom Staat in der Krise erwartet.",
+      "picks": [
+        {
+          "id": "rentenreform-bundesregierung-rente-mit-63-abschlagsfreie-rente-kurzungen-generationen",
+          "why": "Zeigt, wie gekürzte Bundeszuschüsse den Rentenbeitragssatz treiben – wichtig, um die Generationendebatte und die eigene Altersvorsorgeplanung realistisch einzuordnen."
+        },
+        {
+          "id": "ki-kuenstliche-intelligenz-bundesregierung-investitionen-rechenzentren-aktien-wachstum",
+          "why": "Prüft anhand von Analysen, wem die Milliarden-Investitionen von Amazon, Nvidia & Co. in Deutschland nützen – relevant für Wachstumserwartungen und KI-lastige Depots."
+        },
+        {
+          "id": "umfrage-gen-z-demos-unterstutzung-starkerer-staat-gegen-krisen",
+          "why": "Horizont: Umfragedaten zeigen generationenübergreifend den Wunsch nach einem handlungsfähigeren Staat – eine Gegenperspektive zu marktliberalen Lösungen."
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "note": "Löhne vs. Kapital: Lohnquote im Datenvergleich, Mitbestimmung bei Beratern und der Amazon-Streik.",
