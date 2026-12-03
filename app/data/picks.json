@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-02T05:44:17Z",
+  "updated": "2026-12-03T05:44:35Z",
   "days": [
+    {
+      "date": "2026-12-03",
+      "note": "Energiepreise, Industrie-Tarifkonflikt und die Frage, wie Superreichtum entsteht.",
+      "picks": [
+        {
+          "id": "spritpreisdeckel-beschlossen-bundesregierung-entlastung-tankstellen",
+          "why": "Analysiert den frisch beschlossenen Spritpreisdeckel: warum seine Konstruktion kaum Entlastung bringt und was das über Marktmacht im Kraftstoffhandel und Energiepreispolitik sagt."
+        },
+        {
+          "id": "tarifverhandlungen-autoindustrie-vw-metall-und-elektroindustrie-united-auto-workers",
+          "why": "Reallohnverluste im Metallabschluss, 50.000 Stellen bei VW auf der Kippe: Der Vergleich mit US-Autoarbeitern zeigt, wie Tarifpolitik Investitionen in der Industrie erzwingen kann."
+        },
+        {
+          "id": "vermogensteuer-superreiche-tech-oligarchen-paris-summit-umverteilung",
+          "why": "Horizont: Mazzucato argumentiert, dass Vermögensteuern zu spät ansetzen, und will die Marktregeln ändern, durch die Superreichtum entsteht – eine Gegenposition zur Marktgläubigkeit."
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "note": "Rentenfinanzierung, KI-Investitionen und was die Bevölkerung vom Staat in der Krise erwartet.",
