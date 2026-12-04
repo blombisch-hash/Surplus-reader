@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-03T05:44:35Z",
+  "updated": "2026-12-04T05:44:08Z",
   "days": [
+    {
+      "date": "2026-12-04",
+      "note": "Rüstungsindustrie in Deutschland, Finanzrisiken des KI-Booms und die politische Macht der Tech-Elite.",
+      "picks": [
+        {
+          "id": "ki-blase-tech-unternehmen-finanzsystem-platzen",
+          "why": "Zeigt, wie der KI-Wettlauf die Bilanzen der bisher soliden Tech-Giganten verändert und welche Risiken daraus für das Finanzsystem entstehen – passend zur aktuellen KI-Börsenwelle."
+        },
+        {
+          "id": "elbit-waffen-produktion-deutschland",
+          "why": "Elbit Systems baut Munitions- und Funkproduktion in Deutschland massiv aus: ein konkreter Blick darauf, wie Aufrüstung die Industrielandschaft verändert und wer daran beteiligt ist."
+        },
+        {
+          "id": "tech-bros-zu-viel-macht-regieren-kolonialismus-protest",
+          "why": "Horizont: Rechtsökonomin Katharina Pistor deutet die Machtansprüche von Thiel, Musk & Co. als koloniales Herrschaftsmodell – eine Gegenposition zum Vertrauen in Tech-Märkte."
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "note": "Energiepreise, Industrie-Tarifkonflikt und die Frage, wie Superreichtum entsteht.",
