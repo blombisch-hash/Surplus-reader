@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-04T05:44:08Z",
+  "updated": "2026-12-05T05:44:02Z",
   "days": [
+    {
+      "date": "2026-12-05",
+      "note": "Grüne Wirtschaftspolitik, Lehren aus Theranos für Anleger und Trugers Plädoyer für höhere Gewerbesteuer.",
+      "picks": [
+        {
+          "id": "grune-parteitag-bezahlbarkeit-franziska-brantner-ricarda-lang-banaszak",
+          "why": "Vor dem Parteitag streiten Realos und linker Flügel über Energiepreise und Industriepolitik – wichtig, um künftige Weichen der Wirtschaftspolitik einzuschätzen."
+        },
+        {
+          "id": "you-can-see-everything-rezension-silicon-valley-luegen",
+          "why": "Die Doku über Theranos-Gründerin Holmes zeigt, wie Investoren sich von einer Gesundheits-Story ohne belastbare Daten blenden ließen – eine Lektion in Due Diligence."
+        },
+        {
+          "id": "gewerbsteuer-berlin-rgr-haushalt-notlage-finanzen",
+          "why": "Horizont: Wirtschaftsweiser Truger plädiert für eine höhere Gewerbesteuer statt Kürzungen – eine Gegenposition zur üblichen Standortlogik, gut zum Prüfen eigener Annahmen."
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "note": "Rüstungsindustrie in Deutschland, Finanzrisiken des KI-Booms und die politische Macht der Tech-Elite.",
