@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-05T05:44:02Z",
+  "updated": "2026-12-06T05:44:19Z",
   "days": [
+    {
+      "date": "2026-12-06",
+      "note": "Steuer- und Staatsfinanzen im Fokus, dazu ein kritischer Blick auf Europas Kapitalmarktpläne.",
+      "picks": [
+        {
+          "id": "mehrwertsteuererhohung-ungerecht-vermogensteuer-schularick-konsum-krise",
+          "why": "Prüft Schularicks These, eine höhere Mehrwertsteuer wirke wie eine Vermögensteuer – und zeigt, warum sie Konsum und Reallöhne in der Flaute zusätzlich belasten würde."
+        },
+        {
+          "id": "mythos-staatsquote-der-neoliberalismus-ist-nicht-tot-sondern-quicklebendig",
+          "why": "Ordnet die Staatsquote als Kennzahl ein: Was sie über Staatsfinanzen und Sozialstaat aussagt und was nicht – nützlicher Hintergrund zur laufenden Haushalts- und Steuerdebatte."
+        },
+        {
+          "id": "eu-inc-europa-wirtschaft-usa-kapital",
+          "why": "Gegenposition zur Kapitalmarkt-Euphorie: Warum die geplante »EU Inc.« über Private Equity und Finanzialisierung die Abhängigkeit von US-Kapital eher vertiefen könnte."
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "note": "Grüne Wirtschaftspolitik, Lehren aus Theranos für Anleger und Trugers Plädoyer für höhere Gewerbesteuer.",
