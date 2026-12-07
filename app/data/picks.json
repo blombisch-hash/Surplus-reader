@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-06T05:44:19Z",
+  "updated": "2026-12-07T05:44:27Z",
   "days": [
+    {
+      "date": "2026-12-07",
+      "note": "Staatsfinanzen und Verwaltung: Bürokratie, Haushaltsmythen und die Kosten der Aktienrente",
+      "picks": [
+        {
+          "id": "burokratieabbau-kuppers-interview-scheel-kritik-verwaltung",
+          "why": "Interview mit Rechtswissenschaftler Michel Küppers: warum der Ruf nach Bürokratieabbau Verteilungskonflikte verdeckt und welche Reformen eine Verwaltung tatsächlich effizienter machen."
+        },
+        {
+          "id": "podcast~mariana-mazzucato-ein-kapitalismus-der-allen-nutzt-buchvorstellung-frankfurter-buchmesse-video",
+          "why": "Mazzucato im Video zur Frage, warum Milliarden für Rüstung da sind, aber kaum für Klima und Investitionen – passender Hintergrund zur aktuellen Haushalts- und Industriepolitik."
+        },
+        {
+          "id": "aktienrente-kritik-rentenreform-finanzlobby-altersvorsorgereformgesetz",
+          "why": "Gegenposition zur kapitalgedeckten Vorsorge: Frank Hoffer argumentiert, das Altersvorsorgereformgesetz treibe die Kosten. Lohnt sich als Prüfstein zur laufenden Rentendebatte."
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "note": "Steuer- und Staatsfinanzen im Fokus, dazu ein kritischer Blick auf Europas Kapitalmarktpläne.",
