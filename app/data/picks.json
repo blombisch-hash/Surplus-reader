@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-07T05:44:27Z",
+  "updated": "2026-12-08T05:44:05Z",
   "days": [
+    {
+      "date": "2026-12-08",
+      "note": "KI-Investitionen und wer profitiert, Deutungskämpfe in der Rentenreform, sinkende soziale Mobilität.",
+      "picks": [
+        {
+          "id": "ki-kuenstliche-intelligenz-bundesregierung-investitionen-rechenzentren-aktien-wachstum",
+          "why": "Prüft anhand von Analysen, wem die Milliarden-Deals mit Amazon, Nvidia und Co. für Rechenzentren nützen – relevant, um Wachstumsversprechen und KI-Aktienstory realistisch einzuordnen."
+        },
+        {
+          "id": "rentenreform-lobbyismus-sozialpolitik-arbeitgeber-kapital",
+          "why": "Zeigt, wie Arbeitgeberverbände die Rentendebatte geprägt haben – hilfreich, um Argumente zu Beitragssätzen und kapitalgedeckter Vorsorge kritisch zu gewichten."
+        },
+        {
+          "id": "soziale-mobilitaet-ifo-studie-ungleichheit",
+          "why": "Horizont: Eine neue ifo-Studie belegt, dass die soziale Mobilität deutlich gesunken ist – Daten zur Frage, wie verlässlich Bildung und Arbeit noch Aufstieg und Vermögensbildung ermöglichen."
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "note": "Staatsfinanzen und Verwaltung: Bürokratie, Haushaltsmythen und die Kosten der Aktienrente",
