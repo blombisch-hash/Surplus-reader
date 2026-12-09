@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-08T05:44:05Z",
+  "updated": "2026-12-09T05:44:07Z",
   "days": [
+    {
+      "date": "2026-12-09",
+      "note": "Konsumschwäche und Energiepreise, Druck auf die GKV-Finanzen und die ökonomische Seite des Rechtsrucks.",
+      "picks": [
+        {
+          "id": "weihnachtsgeschaft-konsum-armut-ungleichheit-weihnachten-nachfrage",
+          "why": "Zeigt, wie Energiepreise und Inflation den privaten Konsum spalten – relevant für die Einschätzung der Binnennachfrage und der Konjunktur im Winter."
+        },
+        {
+          "id": "gkv-reform-kritik-frauenarztin-gynakologin-frauengesundheit-kinder",
+          "why": "Archiv-Interview passend zur aktuellen GKV-Spardebatte: Eine Ärztin rechnet konkret vor, wie die Reform die Praxisfinanzen belastet."
+        },
+        {
+          "id": "ulrich-siegmund-gewahlt-sachsen-anhalt-ministerprasident-rechtsruck",
+          "why": "Horizont: Erste AfD-Regierung in einem Land – die Analyse fragt, wo das Wirtschaftsprogramm der AfD an seinen Widersprüchen scheitert."
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "note": "KI-Investitionen und wer profitiert, Deutungskämpfe in der Rentenreform, sinkende soziale Mobilität.",
