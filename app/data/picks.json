@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-09T05:44:07Z",
+  "updated": "2026-12-10T05:44:07Z",
   "days": [
+    {
+      "date": "2026-12-10",
+      "note": "Digitaler Euro, Tarifpolitik in der Autoindustrie und die Wohnkrise als Hürde für Familien",
+      "picks": [
+        {
+          "id": "digitaler-euro-eu-einfuhrung-ezb-wero-banken",
+          "why": "Analysiert, wer beim digitalen Euro an Zahlungsgebühren verdient und warum Einsparungen eher Banken als Händlern zufließen könnten – relevant für Zahlungsverkehr und Bankenmarkt in der EU."
+        },
+        {
+          "id": "mercedes-ig-metall-autobranche-vw-tarifvertrag",
+          "why": "Kritische Einordnung des Mercedes-Abschlusses: 37,5 Stunden ohne Lohnausgleich. Zeigt, was Lohnverzicht für Kaufkraft, Beschäftigung und die Industriekonjunktur bedeuten kann."
+        },
+        {
+          "id": "wohnunssuche-familien-wohnkrise-kinderwunsch-klassenfrage",
+          "why": "Horizont-Erweiterung: Wie der Wohnungsmarkt Familienplanung zur Einkommensfrage macht – ein Blick auf Demografie und Wohnpolitik jenseits der Finanzmärkte."
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "note": "Konsumschwäche und Energiepreise, Druck auf die GKV-Finanzen und die ökonomische Seite des Rechtsrucks.",
