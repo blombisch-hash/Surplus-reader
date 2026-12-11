@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-10T05:44:07Z",
+  "updated": "2026-12-11T05:43:58Z",
   "days": [
+    {
+      "date": "2026-12-11",
+      "note": "Weltkonjunktur 2027 unter Trump, Fakten zur Arbeitszeit-Debatte und Studienlage zur Ökonomie der Migration.",
+      "picks": [
+        {
+          "id": "stiglitz-weltwirtschaftskrise-2027-ausblick",
+          "why": "Stiglitz skizziert, wie Zölle, KI-Boom und Inflation 2027 in eine Rezession münden könnten – nützlich, um Konjunktur- und Marktrisiken für das kommende Jahr einzuordnen."
+        },
+        {
+          "id": "mythos-arbeiten-deutsche-zu-wenig-friedrich-merz-deutschland-merz-linartas",
+          "why": "Prüft Merz' These vom zu geringen Arbeitsvolumen anhand von Daten zu Arbeitszeit, Teilzeit und Investitionen – ein faktenbasierter Blick auf Arbeitsmarkt und Wachstum."
+        },
+        {
+          "id": "wissenschaft-studien-einwanderung-migration",
+          "why": "Horizont-Erweiterung: Kompakter Überblick, was empirische Studien zu Löhnen, Fachkräftemangel und Fiskaleffekten von Migration tatsächlich zeigen."
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "note": "Digitaler Euro, Tarifpolitik in der Autoindustrie und die Wohnkrise als Hürde für Familien",
