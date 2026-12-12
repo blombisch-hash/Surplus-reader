@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-11T05:43:58Z",
+  "updated": "2026-12-12T05:44:15Z",
   "days": [
+    {
+      "date": "2026-12-12",
+      "note": "Kürzungspolitik in Sachsen-Anhalt, Löhne und Migration, Schuldenfalle Ägypten",
+      "picks": [
+        {
+          "id": "podcast~sachsen-anhalt-afd-kurzungen-ulrich-siegmund-video",
+          "why": "Neues Video: Kaczmarczyk ordnet ein, welche wirtschaftlichen Folgen Haushaltssperre und angekündigte Kürzungen der neuen Landesregierung haben."
+        },
+        {
+          "id": "migration-asyl-ausbeutung-wirtschaft-afd-rassismus",
+          "why": "Interview: Wie unsicherer Aufenthaltsstatus die Lohnverhandlungsmacht schwächt und welche Branchen davon abhängen – relevant für Arbeitsmarkt und Lohnniveau."
+        },
+        {
+          "id": "agypten-geschichte-wirtschaft-bip-schulden",
+          "why": "Horizont: Langfristanalyse, warum Ägypten trotz Größe seit Jahrzehnten in Schulden- und Devisenabhängigkeit steckt – Kontext für Schwellenländer-Risiken."
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "note": "Weltkonjunktur 2027 unter Trump, Fakten zur Arbeitszeit-Debatte und Studienlage zur Ökonomie der Migration.",
