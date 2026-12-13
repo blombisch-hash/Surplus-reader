@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-12T05:44:15Z",
+  "updated": "2026-12-13T05:44:18Z",
   "days": [
+    {
+      "date": "2026-12-13",
+      "note": "Energiepreise und Marktmacht, Erbschaftsteuer für Firmen und die Ökonomie grenzüberschreitender Geldflüsse.",
+      "picks": [
+        {
+          "id": "gruenen-fraktionschefin-droege-pauschalzahlungen-tankrabatt-zoelle",
+          "why": "Interview zu Energiepreisen: Warum Pauschalzahlungen statt Tankrabatt, wie Konzernmacht Preise treibt und welche Rolle Zölle spielen – relevant für Inflation und Konjunktur."
+        },
+        {
+          "id": "belegschaftserbe-erbschaftsteuer-reform-deutschland-erbe-ungleichheit",
+          "why": "Konkreter Reformvorschlag zur Erbschaftsteuer: Firmenerbe an Belegschaften statt Steuerprivilegien – wichtig für die Debatte um Vermögen, Steuern und Unternehmensnachfolge."
+        },
+        {
+          "id": "rueckueberweisungen-migration-europa-balkan-armut",
+          "why": "Horizont: Rücküberweisungen übersteigen oft Entwicklungshilfe. Der Text zeigt am Balkan, wann sie Regionen stärken und wann sie Abhängigkeit und Armutsrisiken erzeugen."
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "note": "Kürzungspolitik in Sachsen-Anhalt, Löhne und Migration, Schuldenfalle Ägypten",
