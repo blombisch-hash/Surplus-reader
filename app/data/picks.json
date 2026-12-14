@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-13T05:44:18Z",
+  "updated": "2026-12-14T05:44:20Z",
   "days": [
+    {
+      "date": "2026-12-14",
+      "note": "Haushalt 2027 in Zahlen, globale Kapitalströme und ein radikaler Vorschlag zur Lohnmacht.",
+      "picks": [
+        {
+          "id": "59-prozent-der-kurzungen-treffen-frauen",
+          "why": "Studienbasierte Aufschlüsselung der Kürzungen im Bundeshaushalt 2027: wen sie treffen und warum sie langfristig kaum Einsparungen bringen."
+        },
+        {
+          "id": "globalisierung-kapital-migration-grenzen-wirtschaft",
+          "why": "Analyse der Asymmetrie der Globalisierung: freier Kapitalverkehr, beschränkte Arbeitsmobilität – und was das für Arbeitsmärkte und Protektionismus bedeutet."
+        },
+        {
+          "id": "der-grosse-hebel-pflichtmitgliedschaft-in-gewerkschaften",
+          "why": "Bewusste Gegenposition zur Marktlogik: Bontrup fordert Pflichtmitgliedschaft in Gewerkschaften, um Lohnmacht und Tarifbindung zu stärken."
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "note": "Energiepreise und Marktmacht, Erbschaftsteuer für Firmen und die Ökonomie grenzüberschreitender Geldflüsse.",
