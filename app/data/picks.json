@@ -1,581 +1,599 @@
 {
-  "updated": "2026-12-14T05:44:20Z",
-  "days": [
+ "updated": "2026-12-15T05:44:28Z",
+ "days": [
+  {
+   "date": "2026-12-15",
+   "note": "Sparpolitik in Geschichte und Gegenwart: Brüning-Lehren, Pflegefinanzierung und ökonomische Ungleichheit.",
+   "picks": [
     {
-      "date": "2026-12-14",
-      "note": "Haushalt 2027 in Zahlen, globale Kapitalströme und ein radikaler Vorschlag zur Lohnmacht.",
-      "picks": [
-        {
-          "id": "59-prozent-der-kurzungen-treffen-frauen",
-          "why": "Studienbasierte Aufschlüsselung der Kürzungen im Bundeshaushalt 2027: wen sie treffen und warum sie langfristig kaum Einsparungen bringen."
-        },
-        {
-          "id": "globalisierung-kapital-migration-grenzen-wirtschaft",
-          "why": "Analyse der Asymmetrie der Globalisierung: freier Kapitalverkehr, beschränkte Arbeitsmobilität – und was das für Arbeitsmärkte und Protektionismus bedeutet."
-        },
-        {
-          "id": "der-grosse-hebel-pflichtmitgliedschaft-in-gewerkschaften",
-          "why": "Bewusste Gegenposition zur Marktlogik: Bontrup fordert Pflichtmitgliedschaft in Gewerkschaften, um Lohnmacht und Tarifbindung zu stärken."
-        }
-      ]
+     "id": "sparpolitik-bruening-krise-arbeitslosigkeit",
+     "why": "Wirtschaftshistorische Analyse: Schon 1931 lagen Pläne gegen Krise und Arbeitslosigkeit vor – liefert Maßstäbe für die aktuelle Debatte über Haushaltskürzungen."
     },
     {
-      "date": "2026-12-13",
-      "note": "Energiepreise und Marktmacht, Erbschaftsteuer für Firmen und die Ökonomie grenzüberschreitender Geldflüsse.",
-      "picks": [
-        {
-          "id": "gruenen-fraktionschefin-droege-pauschalzahlungen-tankrabatt-zoelle",
-          "why": "Interview zu Energiepreisen: Warum Pauschalzahlungen statt Tankrabatt, wie Konzernmacht Preise treibt und welche Rolle Zölle spielen – relevant für Inflation und Konjunktur."
-        },
-        {
-          "id": "belegschaftserbe-erbschaftsteuer-reform-deutschland-erbe-ungleichheit",
-          "why": "Konkreter Reformvorschlag zur Erbschaftsteuer: Firmenerbe an Belegschaften statt Steuerprivilegien – wichtig für die Debatte um Vermögen, Steuern und Unternehmensnachfolge."
-        },
-        {
-          "id": "rueckueberweisungen-migration-europa-balkan-armut",
-          "why": "Horizont: Rücküberweisungen übersteigen oft Entwicklungshilfe. Der Text zeigt am Balkan, wann sie Regionen stärken und wann sie Abhängigkeit und Armutsrisiken erzeugen."
-        }
-      ]
+     "id": "pflegekrise-demografie-solidarische-pflegeversicherung",
+     "why": "Passend zu neuen Kürzungsplänen im Gesundheitssystem: Wie eine Pflegevollversicherung Demografie und steigende Eigenanteile finanziell abfedern könnte."
     },
     {
-      "date": "2026-12-12",
-      "note": "Kürzungspolitik in Sachsen-Anhalt, Löhne und Migration, Schuldenfalle Ägypten",
-      "picks": [
-        {
-          "id": "podcast~sachsen-anhalt-afd-kurzungen-ulrich-siegmund-video",
-          "why": "Neues Video: Kaczmarczyk ordnet ein, welche wirtschaftlichen Folgen Haushaltssperre und angekündigte Kürzungen der neuen Landesregierung haben."
-        },
-        {
-          "id": "migration-asyl-ausbeutung-wirtschaft-afd-rassismus",
-          "why": "Interview: Wie unsicherer Aufenthaltsstatus die Lohnverhandlungsmacht schwächt und welche Branchen davon abhängen – relevant für Arbeitsmarkt und Lohnniveau."
-        },
-        {
-          "id": "agypten-geschichte-wirtschaft-bip-schulden",
-          "why": "Horizont: Langfristanalyse, warum Ägypten trotz Größe seit Jahrzehnten in Schulden- und Devisenabhängigkeit steckt – Kontext für Schwellenländer-Risiken."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "note": "Weltkonjunktur 2027 unter Trump, Fakten zur Arbeitszeit-Debatte und Studienlage zur Ökonomie der Migration.",
-      "picks": [
-        {
-          "id": "stiglitz-weltwirtschaftskrise-2027-ausblick",
-          "why": "Stiglitz skizziert, wie Zölle, KI-Boom und Inflation 2027 in eine Rezession münden könnten – nützlich, um Konjunktur- und Marktrisiken für das kommende Jahr einzuordnen."
-        },
-        {
-          "id": "mythos-arbeiten-deutsche-zu-wenig-friedrich-merz-deutschland-merz-linartas",
-          "why": "Prüft Merz' These vom zu geringen Arbeitsvolumen anhand von Daten zu Arbeitszeit, Teilzeit und Investitionen – ein faktenbasierter Blick auf Arbeitsmarkt und Wachstum."
-        },
-        {
-          "id": "wissenschaft-studien-einwanderung-migration",
-          "why": "Horizont-Erweiterung: Kompakter Überblick, was empirische Studien zu Löhnen, Fachkräftemangel und Fiskaleffekten von Migration tatsächlich zeigen."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "note": "Digitaler Euro, Tarifpolitik in der Autoindustrie und die Wohnkrise als Hürde für Familien",
-      "picks": [
-        {
-          "id": "digitaler-euro-eu-einfuhrung-ezb-wero-banken",
-          "why": "Analysiert, wer beim digitalen Euro an Zahlungsgebühren verdient und warum Einsparungen eher Banken als Händlern zufließen könnten – relevant für Zahlungsverkehr und Bankenmarkt in der EU."
-        },
-        {
-          "id": "mercedes-ig-metall-autobranche-vw-tarifvertrag",
-          "why": "Kritische Einordnung des Mercedes-Abschlusses: 37,5 Stunden ohne Lohnausgleich. Zeigt, was Lohnverzicht für Kaufkraft, Beschäftigung und die Industriekonjunktur bedeuten kann."
-        },
-        {
-          "id": "wohnunssuche-familien-wohnkrise-kinderwunsch-klassenfrage",
-          "why": "Horizont-Erweiterung: Wie der Wohnungsmarkt Familienplanung zur Einkommensfrage macht – ein Blick auf Demografie und Wohnpolitik jenseits der Finanzmärkte."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "note": "Konsumschwäche und Energiepreise, Druck auf die GKV-Finanzen und die ökonomische Seite des Rechtsrucks.",
-      "picks": [
-        {
-          "id": "weihnachtsgeschaft-konsum-armut-ungleichheit-weihnachten-nachfrage",
-          "why": "Zeigt, wie Energiepreise und Inflation den privaten Konsum spalten – relevant für die Einschätzung der Binnennachfrage und der Konjunktur im Winter."
-        },
-        {
-          "id": "gkv-reform-kritik-frauenarztin-gynakologin-frauengesundheit-kinder",
-          "why": "Archiv-Interview passend zur aktuellen GKV-Spardebatte: Eine Ärztin rechnet konkret vor, wie die Reform die Praxisfinanzen belastet."
-        },
-        {
-          "id": "ulrich-siegmund-gewahlt-sachsen-anhalt-ministerprasident-rechtsruck",
-          "why": "Horizont: Erste AfD-Regierung in einem Land – die Analyse fragt, wo das Wirtschaftsprogramm der AfD an seinen Widersprüchen scheitert."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "note": "KI-Investitionen und wer profitiert, Deutungskämpfe in der Rentenreform, sinkende soziale Mobilität.",
-      "picks": [
-        {
-          "id": "ki-kuenstliche-intelligenz-bundesregierung-investitionen-rechenzentren-aktien-wachstum",
-          "why": "Prüft anhand von Analysen, wem die Milliarden-Deals mit Amazon, Nvidia und Co. für Rechenzentren nützen – relevant, um Wachstumsversprechen und KI-Aktienstory realistisch einzuordnen."
-        },
-        {
-          "id": "rentenreform-lobbyismus-sozialpolitik-arbeitgeber-kapital",
-          "why": "Zeigt, wie Arbeitgeberverbände die Rentendebatte geprägt haben – hilfreich, um Argumente zu Beitragssätzen und kapitalgedeckter Vorsorge kritisch zu gewichten."
-        },
-        {
-          "id": "soziale-mobilitaet-ifo-studie-ungleichheit",
-          "why": "Horizont: Eine neue ifo-Studie belegt, dass die soziale Mobilität deutlich gesunken ist – Daten zur Frage, wie verlässlich Bildung und Arbeit noch Aufstieg und Vermögensbildung ermöglichen."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "note": "Staatsfinanzen und Verwaltung: Bürokratie, Haushaltsmythen und die Kosten der Aktienrente",
-      "picks": [
-        {
-          "id": "burokratieabbau-kuppers-interview-scheel-kritik-verwaltung",
-          "why": "Interview mit Rechtswissenschaftler Michel Küppers: warum der Ruf nach Bürokratieabbau Verteilungskonflikte verdeckt und welche Reformen eine Verwaltung tatsächlich effizienter machen."
-        },
-        {
-          "id": "podcast~mariana-mazzucato-ein-kapitalismus-der-allen-nutzt-buchvorstellung-frankfurter-buchmesse-video",
-          "why": "Mazzucato im Video zur Frage, warum Milliarden für Rüstung da sind, aber kaum für Klima und Investitionen – passender Hintergrund zur aktuellen Haushalts- und Industriepolitik."
-        },
-        {
-          "id": "aktienrente-kritik-rentenreform-finanzlobby-altersvorsorgereformgesetz",
-          "why": "Gegenposition zur kapitalgedeckten Vorsorge: Frank Hoffer argumentiert, das Altersvorsorgereformgesetz treibe die Kosten. Lohnt sich als Prüfstein zur laufenden Rentendebatte."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "note": "Steuer- und Staatsfinanzen im Fokus, dazu ein kritischer Blick auf Europas Kapitalmarktpläne.",
-      "picks": [
-        {
-          "id": "mehrwertsteuererhohung-ungerecht-vermogensteuer-schularick-konsum-krise",
-          "why": "Prüft Schularicks These, eine höhere Mehrwertsteuer wirke wie eine Vermögensteuer – und zeigt, warum sie Konsum und Reallöhne in der Flaute zusätzlich belasten würde."
-        },
-        {
-          "id": "mythos-staatsquote-der-neoliberalismus-ist-nicht-tot-sondern-quicklebendig",
-          "why": "Ordnet die Staatsquote als Kennzahl ein: Was sie über Staatsfinanzen und Sozialstaat aussagt und was nicht – nützlicher Hintergrund zur laufenden Haushalts- und Steuerdebatte."
-        },
-        {
-          "id": "eu-inc-europa-wirtschaft-usa-kapital",
-          "why": "Gegenposition zur Kapitalmarkt-Euphorie: Warum die geplante »EU Inc.« über Private Equity und Finanzialisierung die Abhängigkeit von US-Kapital eher vertiefen könnte."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "note": "Grüne Wirtschaftspolitik, Lehren aus Theranos für Anleger und Trugers Plädoyer für höhere Gewerbesteuer.",
-      "picks": [
-        {
-          "id": "grune-parteitag-bezahlbarkeit-franziska-brantner-ricarda-lang-banaszak",
-          "why": "Vor dem Parteitag streiten Realos und linker Flügel über Energiepreise und Industriepolitik – wichtig, um künftige Weichen der Wirtschaftspolitik einzuschätzen."
-        },
-        {
-          "id": "you-can-see-everything-rezension-silicon-valley-luegen",
-          "why": "Die Doku über Theranos-Gründerin Holmes zeigt, wie Investoren sich von einer Gesundheits-Story ohne belastbare Daten blenden ließen – eine Lektion in Due Diligence."
-        },
-        {
-          "id": "gewerbsteuer-berlin-rgr-haushalt-notlage-finanzen",
-          "why": "Horizont: Wirtschaftsweiser Truger plädiert für eine höhere Gewerbesteuer statt Kürzungen – eine Gegenposition zur üblichen Standortlogik, gut zum Prüfen eigener Annahmen."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "note": "Rüstungsindustrie in Deutschland, Finanzrisiken des KI-Booms und die politische Macht der Tech-Elite.",
-      "picks": [
-        {
-          "id": "ki-blase-tech-unternehmen-finanzsystem-platzen",
-          "why": "Zeigt, wie der KI-Wettlauf die Bilanzen der bisher soliden Tech-Giganten verändert und welche Risiken daraus für das Finanzsystem entstehen – passend zur aktuellen KI-Börsenwelle."
-        },
-        {
-          "id": "elbit-waffen-produktion-deutschland",
-          "why": "Elbit Systems baut Munitions- und Funkproduktion in Deutschland massiv aus: ein konkreter Blick darauf, wie Aufrüstung die Industrielandschaft verändert und wer daran beteiligt ist."
-        },
-        {
-          "id": "tech-bros-zu-viel-macht-regieren-kolonialismus-protest",
-          "why": "Horizont: Rechtsökonomin Katharina Pistor deutet die Machtansprüche von Thiel, Musk & Co. als koloniales Herrschaftsmodell – eine Gegenposition zum Vertrauen in Tech-Märkte."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "note": "Energiepreise, Industrie-Tarifkonflikt und die Frage, wie Superreichtum entsteht.",
-      "picks": [
-        {
-          "id": "spritpreisdeckel-beschlossen-bundesregierung-entlastung-tankstellen",
-          "why": "Analysiert den frisch beschlossenen Spritpreisdeckel: warum seine Konstruktion kaum Entlastung bringt und was das über Marktmacht im Kraftstoffhandel und Energiepreispolitik sagt."
-        },
-        {
-          "id": "tarifverhandlungen-autoindustrie-vw-metall-und-elektroindustrie-united-auto-workers",
-          "why": "Reallohnverluste im Metallabschluss, 50.000 Stellen bei VW auf der Kippe: Der Vergleich mit US-Autoarbeitern zeigt, wie Tarifpolitik Investitionen in der Industrie erzwingen kann."
-        },
-        {
-          "id": "vermogensteuer-superreiche-tech-oligarchen-paris-summit-umverteilung",
-          "why": "Horizont: Mazzucato argumentiert, dass Vermögensteuern zu spät ansetzen, und will die Marktregeln ändern, durch die Superreichtum entsteht – eine Gegenposition zur Marktgläubigkeit."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "note": "Rentenfinanzierung, KI-Investitionen und was die Bevölkerung vom Staat in der Krise erwartet.",
-      "picks": [
-        {
-          "id": "rentenreform-bundesregierung-rente-mit-63-abschlagsfreie-rente-kurzungen-generationen",
-          "why": "Zeigt, wie gekürzte Bundeszuschüsse den Rentenbeitragssatz treiben – wichtig, um die Generationendebatte und die eigene Altersvorsorgeplanung realistisch einzuordnen."
-        },
-        {
-          "id": "ki-kuenstliche-intelligenz-bundesregierung-investitionen-rechenzentren-aktien-wachstum",
-          "why": "Prüft anhand von Analysen, wem die Milliarden-Investitionen von Amazon, Nvidia & Co. in Deutschland nützen – relevant für Wachstumserwartungen und KI-lastige Depots."
-        },
-        {
-          "id": "umfrage-gen-z-demos-unterstutzung-starkerer-staat-gegen-krisen",
-          "why": "Horizont: Umfragedaten zeigen generationenübergreifend den Wunsch nach einem handlungsfähigeren Staat – eine Gegenperspektive zu marktliberalen Lösungen."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "note": "Löhne vs. Kapital: Lohnquote im Datenvergleich, Mitbestimmung bei Beratern und der Amazon-Streik.",
-      "picks": [
-        {
-          "id": "lohnquote-ungleichheit-einkommen-vergleich-deutschland-usa",
-          "why": "Datenvergleich USA–Deutschland: Warum Unternehmensgewinne den Löhnen davonlaufen – relevant für die Frage, woher Aktienrenditen kommen und wie lange das trägt."
-        },
-        {
-          "id": "mckinsey-betriebsraete-kuendigung-gewerkschaften",
-          "why": "Konkreter Fall aus der Beraterbranche: Wie Konzerne Betriebsratsgründungen abwehren und was das über Mitbestimmung in hochbezahlten Bürojobs verrät."
-        },
-        {
-          "id": "black-friday-amazon-streik-deutschland-verdi-union-busting",
-          "why": "Horizont: Kurze Nachricht zum Rekordstreik am umsatzstärksten Tag – die Beschäftigtenperspektive auf einen Konzern, den viele nur als Aktie kennen."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "note": "Energiepreise und Inflation, Sozialpolitik im EU-Wahlkampf und leise Kürzungen im Bundeshaushalt.",
-      "picks": [
-        {
-          "id": "ol-inflation-iran-ursachen-knappheit-ubergewinne-olkonzerne",
-          "why": "Zerlegt den Ölpreisanstieg in echte Knappheit und mögliche Übergewinne der Konzerne – hilfreicher Rahmen, um Energiepreise und Inflation im Winter einzuordnen."
-        },
-        {
-          "id": "spanien-wahl-pedro-sanchez-chancen-reichensteuer-mieten-sozialpolitik",
-          "why": "Spanien testet vor der Neuwahl Reichensteuer, höheren Mindestlohn und Mieterschutz – ein Lehrstück, ob Verteilungspolitik in der EU Wahlen gewinnt."
-        },
-        {
-          "id": "initiativen-vor-dem-aus-der-bund-spart-an-der-integration-vor-ort",
-          "why": "Horizont: Abseits der großen Haushaltsdebatte streicht der Bund ein Patenschaftsprogramm um 96 Prozent – was solche leisen Kürzungen vor Ort bedeuten."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "note": "Big Tech zwischen Rente und Profit, Kapitaldeckung im Realitätscheck, Bezahlbarkeit als Machtfrage",
-      "picks": [
-        {
-          "id": "camillelogeay-interview-rentenkommission-kapitaldeckung-risiken",
-          "why": "Ein Mitglied der Rentenkommission ordnet nüchtern Chancen und Risiken der Kapitaldeckung ein – passend zur laufenden Debatte um Altersvorsorgedepot und Frühstart-Rente."
-        },
-        {
-          "id": "varoufakis-technofeudalismus-rezension-cloud-kapital-big-tech-ki",
-          "why": "Die Rezension prüft Varoufakis’ These vom Cloud-Kapital und zeigt, dass hinter Big Tech Rechenzentren und klassische Profite stehen – relevant für die Bewertung von Tech-Schwergewichten."
-        },
-        {
-          "id": "bezahlbarkeit-schwesig-heil-spd-parteivorsitz-bundesvorsitz",
-          "why": "Horizont: Wie »Bezahlbarkeit« von Mamdani bis zum SPD-Vorsitz zum politischen Leitbegriff wird – und was das für die künftige Wirtschafts- und Sozialpolitik bedeutet."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "note": "Globale Steuerpolitik, Macht der Tech-Milliardäre und eine Gegenposition zur kapitalgedeckten Rente.",
-      "picks": [
-        {
-          "id": "piketty-un-vereinte-nationen-steuerkonvention-abstimmung-nairobi",
-          "why": "Piketty erklärt, was die in Nairobi verhandelte UN-Steuerkonvention für Konzern- und Milliardärsbesteuerung bedeutet – relevant für die künftige internationale Steuerordnung."
-        },
-        {
-          "id": "jayati-gosh-milliardaere-oligarchie-ki-medien-steuern",
-          "why": "Jayati Ghosh analysiert, wie wenige Milliardäre über KI, Medien und Steuern bestimmen – ein Blick auf Machtkonzentration, die auch Tech-Bewertungen und Regulierung prägt."
-        },
-        {
-          "id": "kapitalrente-okonomischegesetze-mackenroththeorem",
-          "why": "Gegenposition zur Aktienrente: Bontrup argumentiert mit dem Mackenroth-Theorem, dass auch Kapitaldeckung am Ende aus laufender Arbeit bezahlt wird – passend zur Debatte ums Altersvorsorgedepot."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "note": "Anleihemärkte, Industriepolitik für Dienste und die ökonomischen Kosten von Gewalt",
-      "picks": [
-        {
-          "id": "podcast~staatsanleihen-krise-adamtooze-podcast-video",
-          "why": "Adam Tooze ordnet den weltweiten Renditeanstieg bei Staatsanleihen ein – passender Hintergrund zur aktuellen Debatte um US-Treasuries und Fed."
-        },
-        {
-          "id": "mittelschicht-in-gefahr-industriepolitik-dienstleistungen-dani-rodrik-buch",
-          "why": "Dani Rodrik argumentiert, dass Reindustrialisierung die Mittelschicht nicht rettet, und skizziert eine Industriepolitik für Pflege, Handel und Dienste."
-        },
-        {
-          "id": "tage-gegen-gewalt-an-frauen-frauenhausplatze-kurzungen",
-          "why": "Horizont-Erweiterung: Asha Hedayati zeigt, dass Gewalt gegen Frauen ökonomische Ursachen hat und der Staat vor allem für die Folgekosten statt Prävention zahlt."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "note": "Staatsfinanzen unter Druck: EU-Fiskalregeln nach dem Rüstungsboom, Fondsrente à la Schweden und eine Care-Abgabe.",
-      "picks": [
-        {
-          "id": "aufruestung-fiskalregeln-eu-austeritaet-kuerzungen",
-          "why": "Heimberger zeigt, was passiert, wenn die EU-Ausnahmeregel für Verteidigung 2028 ausläuft: höhere Steuern oder Sozialkürzungen – wichtig für Haushalts- und Konjunkturausblick."
-        },
-        {
-          "id": "altersvorsorgedepot-schweden-deutschland-rente-fonds",
-          "why": "Archivstück zur laufenden Rentendebatte: Schwedens Prämienrente als Vorbild für das Altersvorsorgedepot – Kosten, Fondsauswahl und Staatsfonds im Vergleich."
-        },
-        {
-          "id": "feministische-haushaltspolitik-budget-fur-sorgearbeit-steuer-unternehmen",
-          "why": "Gegenposition zur üblichen Haushaltslogik: Pflege und Sorgearbeit als Grundlage aller Produktivität, finanziert über eine Abgabe auf Unternehmensgewinne."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "note": "Staatsfinanzen im Fokus: Sparkurs in Österreich, US-Anleihemarkt und der Staat als Klima-Akteur.",
-      "picks": [
-        {
-          "id": "osterreich-budgetpolitik-konsolidierung-sparpolitik",
-          "why": "Gleiche Ausgangslage, gegensätzliche Haushaltspolitik: Der Vergleich Österreich–Deutschland zeigt, wie Schuldenregeln und Konsolidierung Konjunktur und Investitionen prägen."
-        },
-        {
-          "id": "us-staatsanleihen-krise-fed-finanzministerium",
-          "why": "Katharina Pistor analysiert die Spannungen am US-Anleihemarkt und die Rolle von Fed und Finanzministerium – relevant für Zinsen, Renditen und Anlagerisiken."
-        },
-        {
-          "id": "cop31-gescheitert-un-verhandlungen-klima-klimaschutz",
-          "why": "Gegenposition zur Marktlogik: Mazzucato argumentiert nach der gescheiterten COP31, dass Klimaschutz handlungsfähige Staaten und öffentliche Beschaffung braucht."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "note": "Gaspreise im Winter, Nvidias Chef zwischen KI-Boom und Politik, dazu Care-Arbeit als Wirtschaftsfaktor.",
-      "picks": [
-        {
-          "id": "podcast~gaskrise-winter-heizen-katherina-reiche-energiekrise-video",
-          "why": "Ordnet ein, ob Reaktivierung von Kohle- und Ölkraftwerken eine Gaspreiskrise verhindern kann – relevant für Energiepreise, Inflation und Industrie im Winter."
-        },
-        {
-          "id": "nvidia-ceo-jensen-huang-tech-bro-ki-kunstliche-intelligenz",
-          "why": "Portrait des Mannes hinter dem wichtigsten Chip-Entwickler: Wie Huang politisch tickt, hilft, Risiken der KI-lastigen Indizes und ETFs besser einzuschätzen."
-        },
-        {
-          "id": "silvia-federici-interview-lohn-fur-hausarbeit-wages-for-housework",
-          "why": "Gegenperspektive: Federici erklärt, warum unbezahlte Sorge- und Pflegearbeit Wertschöpfung ist und Pflegeroboter keine Lösung – passend zur Pflegereform-Debatte."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "note": "Inflation und Währung, Arbeitskosten vs. Dividende, Lehren aus 1929 für heutige Börsenblasen",
-      "picks": [
-        {
-          "id": "turkische-geldpolitik-wahrung-ungleichheit-inflation",
-          "why": "Fallstudie zur türkischen Geldpolitik: wie Lira-Schwäche und Inflation Sparer in Gold treiben und Haushalte ohne Vermögen am härtesten treffen – Notenbankpolitik konkret."
-        },
-        {
-          "id": "vw-nullrunde-35-stunden-woche-tarifverhandlungen-ig-metall",
-          "why": "Kurz und aktuell: VW will Nullrunden und längere Arbeitszeiten, hält aber an der Dividende fest – relevant für die Bewertung von Industrieaktien und Lohnentwicklung."
-        },
-        {
-          "id": "borsencrash-1929-black-tuesday-great-depression",
-          "why": "Gegenperspektive zur Marktgläubigkeit: Der Text verknüpft den Crash von 1929 mit Vermögenskonzentration – ein historischer Prüfstein für die aktuelle Debatte über KI-Blasen."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "note": "KI als Wirtschaftsfaktor: Besteuerung, Börsenblase und Geschäftsmodelle ohne Eigentum.",
-      "picks": [
-        {
-          "id": "debatte-ki-steuer-besteuerung-tech-konzerne-wildberger-prien-vorschlag-pro-contra",
-          "why": "Pro und Contra zur KI-Steuer: Sollen Tech-Konzerne mehr zahlen, wenn KI Jobs ersetzt und die Sozialversicherung Beitragszahler verliert? Beide Seiten kompakt gegenübergestellt."
-        },
-        {
-          "id": "podcast~ki-bubble-crash-blase-adamtooze-video",
-          "why": "Adam Tooze erklärt, warum Aktienkurse trotz Krisen steigen und wie fragil der KI-Boom ist – passender Hintergrund zu Nvidia-Zahlen und dem anstehenden Anthropic-Börsengang."
-        },
-        {
-          "id": "gta-vi-gta6-playstation5-teuer-inflation-konsolen-rentenkapitalismus",
-          "why": "Horizont: Am Beispiel GTA VI zeigt der Text, wie Abo- und Mikrotransaktionsmodelle Konsumenten zu Dauerzahlern ohne Eigentum machen – Rentenkapitalismus im Alltag."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "note": "Bonität und Arbeitsrecht: neue Regeln für Score und Kündigungsschutz, dazu Geldschöpfung im Klimakontext.",
-      "picks": [
-        {
-          "id": "schufa-score-kritik-verbraucherrechte-bonitat-gerichtsverfahren",
-          "why": "Seit 20. November muss die Schufa ihre Score-Berechnung offenlegen. Der Text erklärt, wie der private Konzern Bonität bewertet und was das für Kredite bedeutet."
-        },
-        {
-          "id": "arbeitsmarktreform-arbeitsrecht-befristung-kuendigungsschutz-unternehmen-beschaeftigte",
-          "why": "Konkreter Überblick, was sich 2027 im Arbeitsrecht ändert: längere Befristungen, weniger Kündigungsschutz, Arbeitszeit – und wem die Reform nützt."
-        },
-        {
-          "id": "cop31-klilmakonferenz-finanzen-klimafinanzierung-geldschopfung",
-          "why": "Horizont: Statt Klimafinanzierung nur über Staatshaushalte zu denken, rückt der Text die Kreditschöpfung der Geschäftsbanken ins Zentrum – ein geldpolitischer Blick auf COP31."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "note": "KI-Börsengang und ETF-Risiken, Energiepreise im Gaswinter, globale Arbeitsstandards",
-      "picks": [
-        {
-          "id": "anthropic-borsengang-ipo-etfs-sparplane-gefahren",
-          "why": "17 Mrd. Dollar Quartalsumsatz gegen fast 900 Mrd. Zahlungszusagen außerhalb der Bilanz: relevant, weil Anthropic bald in breiten ETF-Sparplänen stecken dürfte."
-        },
-        {
-          "id": "der-grosse-hebel-preisdeckel-strom-gas-iberischer-mechanismus",
-          "why": "Passend zur drohenden Gaspreiskrise: wie der in Spanien und Portugal erprobte Iberische Mechanismus Strompreise gedeckelt hat und was er für Inflation bedeutet."
-        },
-        {
-          "id": "internationalen-arbeitsorganisation-ilo-soziale-gerechtigkeit-international",
-          "why": "Blick über den Markt hinaus: Jayati Ghosh zeigt, wie die ILO Arbeitsstandards zwischen Staaten, Arbeitgebern und Gewerkschaften aushandelt."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "note": "Wirtschaftsweisen-Gutachten, Arzneimittelkosten in der GKV und Frankreichs Wirtschaftskurs im Streit",
-      "picks": [
-        {
-          "id": "wirtschaftsweiser-achim-truger-jahresgutachten-wirtschaftsweisen-svr-haushalt",
-          "why": "Ratsmitglied Truger verteidigt das neue Jahresgutachten gegen Kritik – kompakte Einordnung, was der Sachverständigenrat zu Haushalt, Sondervermögen und Konjunktur empfiehlt."
-        },
-        {
-          "id": "pharma-gkv-spargesetz-gesundheit-lobby-industrie",
-          "why": "Analyse, warum das GKV-Spargesetz die Arzneimittelausgaben weitgehend ausspart – passend zur laufenden Debatte über Pflege- und Kassenfinanzierung, mit Blick auf Pharma-Margen und Aktionäre."
-        },
-        {
-          "id": "macrons-wirtschaftspolitik-autoritarer-liberalismus-proteste-frankreich",
-          "why": "Gegenposition: Ökonom Éric Berr zieht eine harte Bilanz von Macrons marktliberaler Reformpolitik und erklärt, warum sie Proteste und politische Polarisierung befeuert hat."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "note": "Energiepreise vor dem Winter, Dienstleistungen als Wachstumstreiber und eine Gegenrechnung zur Vergesellschaftung.",
-      "picks": [
-        {
-          "id": "podcast~nachste-gaspreiskrise-iran-krieg-winter-heizen-katherina-reiche-video",
-          "why": "Steigende Börsen-Gaspreise und halbvolle Speicher: Das Video ordnet ein, ob eine neue Gaspreiskrise droht – relevant für Inflation, Industrie und Zinsausblick."
-        },
-        {
-          "id": "wirtschaftswachstum-dienstleistungen-dienstleistungssektor-arbeitsplatze-revolution-arbeit",
-          "why": "Dani Rodrik argumentiert, dass Dienstleistungen die Industrie als Wachstumsmotor ablösen – und fragt, warum Löhne davon kaum profitieren. Wichtig für Produktivität und Arbeitsmarkt."
-        },
-        {
-          "id": "studie-vergesellschaftung-entschadigung-bezahlbar-tom-krebs-patrick-kaczmarczyk",
-          "why": "Gegenposition zur Marktlogik: Eine Studie rechnet vor, dass die Berliner Vergesellschaftung unter 16 Mrd. Euro bleibt und sich aus Mieten finanziert – Zahlen kritisch prüfen."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "note": "Haushalt 2027 in Zahlen, US-Wirtschaftspolitik nach den Midterms und Vermögensungleichheit im Norden",
-      "picks": [
-        {
-          "id": "bundeshaushalt-2027-kurzungen-frauen-cdu-spd-regierung",
-          "why": "Zerlegt die Kürzungen im Bundeshaushalt 2027 nach Betroffenen: 59 Prozent treffen Frauen. Konkrete Zahlen zu Sozialposten statt Schlagzeilen über Sparvolumen."
-        },
-        {
-          "id": "trump-usa-midterms-wirtschaftspolitik-demokraten-adam-tooze",
-          "why": "Adam Tooze ordnet ein, was ein geschwächter Trump für KI-Investitionen und Welthandel bedeutet – relevant für Marktausblick und Zölle diese Woche."
-        },
-        {
-          "id": "studie-skandinavien-ist-ein-bullerbu-fur-die-reichsten",
-          "why": "Gegenperspektive: Zucmans neue Studie zeigt, dass Superreiche in Schweden und Norwegen kaum Steuern zahlen – stellt das Bild vom nordischen Umverteilungsmodell infrage."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "note": "Steuern, KI-Rüstungsboom und eine gewerkschaftliche Sicht auf Preise und Löhne",
-      "picks": [
-        {
-          "id": "klingbeils-steuerreform-einkommensteuer-kalte-progression-nicht-ausgeglichen",
-          "why": "Kurze Datenanalyse zur Einkommensteuerreform: Die kalte Progression wird nicht ausgeglichen, bei 40.000 Euro fehlen real rund 190 Euro im Jahr – relevant für die eigene Netto-Planung."
-        },
-        {
-          "id": "ruestung-und-ki-palantir-openai-googlie-pentagon-vertrage",
-          "why": "Wie Pentagon-Verträge Palantir, OpenAI und Google zu Rüstungskonzernen machen – wichtig für die Einordnung von KI-Bewertungen und Tech-Klumpenrisiken im Depot."
-        },
-        {
-          "id": "podcast~antifaschistische-wirtschaftspolitik-buch-weber-fahimi-dgb-video",
-          "why": "Horizont: Isabella Weber und DGB-Chefin Yasmin Fahimi argumentieren für Preiseingriffe und starke Löhne statt Marktvertrauen – eine Gegenposition zur marktliberalen Sicht."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "note": "Europas Wachstumsstrategie, wer am digitalen Bezahlen verdient, und eine Grundsatzkritik am Ökonomie-Mainstream.",
-      "picks": [
-        {
-          "id": "europa-wettbewerb-china-usa-ki-wachstum-wirtschaft",
-          "why": "Dani Rodrik skizziert, wie Europa zwischen China und den USA mit eigener Wachstums- und Produktivitätsstrategie bestehen kann – relevant für Industrie- und Standortausblick."
-        },
-        {
-          "id": "digitalisierung-geld-abschaffung-bargeld-wer-profitiert",
-          "why": "Interview mit Soziologin Barbara Brandl: wer an Kartengebühren und Bezahlapps verdient und warum Bargeld als Infrastruktur zählt – passt zur aktuellen Debatte um den digitalen Euro."
-        },
-        {
-          "id": "mainstream-okonomik-neoklassik-keynes-keynesianismus",
-          "why": "Horizont: James K. Galbraith argumentiert, der Mainstream-Ökonomik fehle ein theoretischer Kern, und stellt Keynes und Minsky dagegen – Gegenposition zur Marktgläubigkeit."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "note": "Geld & Souveränität, Pflegefinanzierung und Märkte gegen Wählerwillen.",
-      "picks": [
-        {
-          "id": "digitaler-euro-us-dollar-banken-zentralbank",
-          "why": "EZB, Stablecoins und Dollar-Abhängigkeit: Warum der digitale Euro ohne eigene Zahlungsinfrastruktur Europa nicht unabhängiger macht – Geldpolitik trifft Geopolitik."
-        },
-        {
-          "id": "pflegereform-kurzungen-pflegekrise-pflegegeld-spd-cdu",
-          "why": "Was das Pflegeneuordnungsgesetz für Pflegefinanzierung und Pflegeversicherung bedeutet und wer die Kürzungen trägt – zentral für Sozialversicherung und Gesundheitsökonomie."
-        },
-        {
-          "id": "lula-brasilien-gewonnen-wahl-markte-borse-sparprogramm",
-          "why": "Gegenperspektive zur Marktgläubigkeit: Nach Lulas Wahlsieg fiel die Börse um 13,9 Prozent – wie Finanzmärkte Sparprogramme erzwingen, die Wähler abgelehnt haben."
-        }
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "note": "Schwerpunkt Finanzmärkte und Pharma – plus eine Gegenposition zum Thema Vermögensaufbau.",
-      "picks": [
-        {
-          "id": "podcast~nachste-schuldenkrise-finanzkrise-frankreich-usa-anleihen-renditen",
-          "why": "Finanzmärkte kompakt als Video: Adam Tooze ordnet steigende Anleiherenditen in Frankreich und den USA ein und was der KI-Boom damit zu tun hat – relevant für jedes Anleihe- und Aktiendepot."
-        },
-        {
-          "id": "mamdani-forschung-unternehmen-gewinne",
-          "why": "Pharma & Forschung: Wer finanziert Innovation wie bei BioNTech, und wer bekommt die Gewinne? Eine Perspektive auf das Geschäftsmodell der Branche, die man aus Unternehmenssicht selten hört."
-        },
-        {
-          "id": "fruhstart-kapitalrente-kritik-borse-aktienrente",
-          "why": "Horizont-Erweiterung: Christoph Butterwegge kritisiert Frühstart- und Kapitalrente als Börsen-Booster. Eine bewusste Gegenposition zum eigenen Vermögensaufbau mit Aktien – gut, um die eigenen Argumente zu prüfen."
-        }
-      ]
+     "id": "rassismus-stratification-economics-william-darity-interview",
+     "why": "Horizont: Interview mit Stratification-Economics-Pionier Darity – wie Gruppenvorteile Ungleichheit am Arbeitsmarkt stabilisieren, jenseits reiner Marktlogik."
     }
-  ]
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "note": "Haushalt 2027 in Zahlen, globale Kapitalströme und ein radikaler Vorschlag zur Lohnmacht.",
+   "picks": [
+    {
+     "id": "59-prozent-der-kurzungen-treffen-frauen",
+     "why": "Studienbasierte Aufschlüsselung der Kürzungen im Bundeshaushalt 2027: wen sie treffen und warum sie langfristig kaum Einsparungen bringen."
+    },
+    {
+     "id": "globalisierung-kapital-migration-grenzen-wirtschaft",
+     "why": "Analyse der Asymmetrie der Globalisierung: freier Kapitalverkehr, beschränkte Arbeitsmobilität – und was das für Arbeitsmärkte und Protektionismus bedeutet."
+    },
+    {
+     "id": "der-grosse-hebel-pflichtmitgliedschaft-in-gewerkschaften",
+     "why": "Bewusste Gegenposition zur Marktlogik: Bontrup fordert Pflichtmitgliedschaft in Gewerkschaften, um Lohnmacht und Tarifbindung zu stärken."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Energiepreise und Marktmacht, Erbschaftsteuer für Firmen und die Ökonomie grenzüberschreitender Geldflüsse.",
+   "picks": [
+    {
+     "id": "gruenen-fraktionschefin-droege-pauschalzahlungen-tankrabatt-zoelle",
+     "why": "Interview zu Energiepreisen: Warum Pauschalzahlungen statt Tankrabatt, wie Konzernmacht Preise treibt und welche Rolle Zölle spielen – relevant für Inflation und Konjunktur."
+    },
+    {
+     "id": "belegschaftserbe-erbschaftsteuer-reform-deutschland-erbe-ungleichheit",
+     "why": "Konkreter Reformvorschlag zur Erbschaftsteuer: Firmenerbe an Belegschaften statt Steuerprivilegien – wichtig für die Debatte um Vermögen, Steuern und Unternehmensnachfolge."
+    },
+    {
+     "id": "rueckueberweisungen-migration-europa-balkan-armut",
+     "why": "Horizont: Rücküberweisungen übersteigen oft Entwicklungshilfe. Der Text zeigt am Balkan, wann sie Regionen stärken und wann sie Abhängigkeit und Armutsrisiken erzeugen."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "note": "Kürzungspolitik in Sachsen-Anhalt, Löhne und Migration, Schuldenfalle Ägypten",
+   "picks": [
+    {
+     "id": "podcast~sachsen-anhalt-afd-kurzungen-ulrich-siegmund-video",
+     "why": "Neues Video: Kaczmarczyk ordnet ein, welche wirtschaftlichen Folgen Haushaltssperre und angekündigte Kürzungen der neuen Landesregierung haben."
+    },
+    {
+     "id": "migration-asyl-ausbeutung-wirtschaft-afd-rassismus",
+     "why": "Interview: Wie unsicherer Aufenthaltsstatus die Lohnverhandlungsmacht schwächt und welche Branchen davon abhängen – relevant für Arbeitsmarkt und Lohnniveau."
+    },
+    {
+     "id": "agypten-geschichte-wirtschaft-bip-schulden",
+     "why": "Horizont: Langfristanalyse, warum Ägypten trotz Größe seit Jahrzehnten in Schulden- und Devisenabhängigkeit steckt – Kontext für Schwellenländer-Risiken."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "note": "Weltkonjunktur 2027 unter Trump, Fakten zur Arbeitszeit-Debatte und Studienlage zur Ökonomie der Migration.",
+   "picks": [
+    {
+     "id": "stiglitz-weltwirtschaftskrise-2027-ausblick",
+     "why": "Stiglitz skizziert, wie Zölle, KI-Boom und Inflation 2027 in eine Rezession münden könnten – nützlich, um Konjunktur- und Marktrisiken für das kommende Jahr einzuordnen."
+    },
+    {
+     "id": "mythos-arbeiten-deutsche-zu-wenig-friedrich-merz-deutschland-merz-linartas",
+     "why": "Prüft Merz' These vom zu geringen Arbeitsvolumen anhand von Daten zu Arbeitszeit, Teilzeit und Investitionen – ein faktenbasierter Blick auf Arbeitsmarkt und Wachstum."
+    },
+    {
+     "id": "wissenschaft-studien-einwanderung-migration",
+     "why": "Horizont-Erweiterung: Kompakter Überblick, was empirische Studien zu Löhnen, Fachkräftemangel und Fiskaleffekten von Migration tatsächlich zeigen."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Digitaler Euro, Tarifpolitik in der Autoindustrie und die Wohnkrise als Hürde für Familien",
+   "picks": [
+    {
+     "id": "digitaler-euro-eu-einfuhrung-ezb-wero-banken",
+     "why": "Analysiert, wer beim digitalen Euro an Zahlungsgebühren verdient und warum Einsparungen eher Banken als Händlern zufließen könnten – relevant für Zahlungsverkehr und Bankenmarkt in der EU."
+    },
+    {
+     "id": "mercedes-ig-metall-autobranche-vw-tarifvertrag",
+     "why": "Kritische Einordnung des Mercedes-Abschlusses: 37,5 Stunden ohne Lohnausgleich. Zeigt, was Lohnverzicht für Kaufkraft, Beschäftigung und die Industriekonjunktur bedeuten kann."
+    },
+    {
+     "id": "wohnunssuche-familien-wohnkrise-kinderwunsch-klassenfrage",
+     "why": "Horizont-Erweiterung: Wie der Wohnungsmarkt Familienplanung zur Einkommensfrage macht – ein Blick auf Demografie und Wohnpolitik jenseits der Finanzmärkte."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Konsumschwäche und Energiepreise, Druck auf die GKV-Finanzen und die ökonomische Seite des Rechtsrucks.",
+   "picks": [
+    {
+     "id": "weihnachtsgeschaft-konsum-armut-ungleichheit-weihnachten-nachfrage",
+     "why": "Zeigt, wie Energiepreise und Inflation den privaten Konsum spalten – relevant für die Einschätzung der Binnennachfrage und der Konjunktur im Winter."
+    },
+    {
+     "id": "gkv-reform-kritik-frauenarztin-gynakologin-frauengesundheit-kinder",
+     "why": "Archiv-Interview passend zur aktuellen GKV-Spardebatte: Eine Ärztin rechnet konkret vor, wie die Reform die Praxisfinanzen belastet."
+    },
+    {
+     "id": "ulrich-siegmund-gewahlt-sachsen-anhalt-ministerprasident-rechtsruck",
+     "why": "Horizont: Erste AfD-Regierung in einem Land – die Analyse fragt, wo das Wirtschaftsprogramm der AfD an seinen Widersprüchen scheitert."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "note": "KI-Investitionen und wer profitiert, Deutungskämpfe in der Rentenreform, sinkende soziale Mobilität.",
+   "picks": [
+    {
+     "id": "ki-kuenstliche-intelligenz-bundesregierung-investitionen-rechenzentren-aktien-wachstum",
+     "why": "Prüft anhand von Analysen, wem die Milliarden-Deals mit Amazon, Nvidia und Co. für Rechenzentren nützen – relevant, um Wachstumsversprechen und KI-Aktienstory realistisch einzuordnen."
+    },
+    {
+     "id": "rentenreform-lobbyismus-sozialpolitik-arbeitgeber-kapital",
+     "why": "Zeigt, wie Arbeitgeberverbände die Rentendebatte geprägt haben – hilfreich, um Argumente zu Beitragssätzen und kapitalgedeckter Vorsorge kritisch zu gewichten."
+    },
+    {
+     "id": "soziale-mobilitaet-ifo-studie-ungleichheit",
+     "why": "Horizont: Eine neue ifo-Studie belegt, dass die soziale Mobilität deutlich gesunken ist – Daten zur Frage, wie verlässlich Bildung und Arbeit noch Aufstieg und Vermögensbildung ermöglichen."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "note": "Staatsfinanzen und Verwaltung: Bürokratie, Haushaltsmythen und die Kosten der Aktienrente",
+   "picks": [
+    {
+     "id": "burokratieabbau-kuppers-interview-scheel-kritik-verwaltung",
+     "why": "Interview mit Rechtswissenschaftler Michel Küppers: warum der Ruf nach Bürokratieabbau Verteilungskonflikte verdeckt und welche Reformen eine Verwaltung tatsächlich effizienter machen."
+    },
+    {
+     "id": "podcast~mariana-mazzucato-ein-kapitalismus-der-allen-nutzt-buchvorstellung-frankfurter-buchmesse-video",
+     "why": "Mazzucato im Video zur Frage, warum Milliarden für Rüstung da sind, aber kaum für Klima und Investitionen – passender Hintergrund zur aktuellen Haushalts- und Industriepolitik."
+    },
+    {
+     "id": "aktienrente-kritik-rentenreform-finanzlobby-altersvorsorgereformgesetz",
+     "why": "Gegenposition zur kapitalgedeckten Vorsorge: Frank Hoffer argumentiert, das Altersvorsorgereformgesetz treibe die Kosten. Lohnt sich als Prüfstein zur laufenden Rentendebatte."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Steuer- und Staatsfinanzen im Fokus, dazu ein kritischer Blick auf Europas Kapitalmarktpläne.",
+   "picks": [
+    {
+     "id": "mehrwertsteuererhohung-ungerecht-vermogensteuer-schularick-konsum-krise",
+     "why": "Prüft Schularicks These, eine höhere Mehrwertsteuer wirke wie eine Vermögensteuer – und zeigt, warum sie Konsum und Reallöhne in der Flaute zusätzlich belasten würde."
+    },
+    {
+     "id": "mythos-staatsquote-der-neoliberalismus-ist-nicht-tot-sondern-quicklebendig",
+     "why": "Ordnet die Staatsquote als Kennzahl ein: Was sie über Staatsfinanzen und Sozialstaat aussagt und was nicht – nützlicher Hintergrund zur laufenden Haushalts- und Steuerdebatte."
+    },
+    {
+     "id": "eu-inc-europa-wirtschaft-usa-kapital",
+     "why": "Gegenposition zur Kapitalmarkt-Euphorie: Warum die geplante »EU Inc.« über Private Equity und Finanzialisierung die Abhängigkeit von US-Kapital eher vertiefen könnte."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "note": "Grüne Wirtschaftspolitik, Lehren aus Theranos für Anleger und Trugers Plädoyer für höhere Gewerbesteuer.",
+   "picks": [
+    {
+     "id": "grune-parteitag-bezahlbarkeit-franziska-brantner-ricarda-lang-banaszak",
+     "why": "Vor dem Parteitag streiten Realos und linker Flügel über Energiepreise und Industriepolitik – wichtig, um künftige Weichen der Wirtschaftspolitik einzuschätzen."
+    },
+    {
+     "id": "you-can-see-everything-rezension-silicon-valley-luegen",
+     "why": "Die Doku über Theranos-Gründerin Holmes zeigt, wie Investoren sich von einer Gesundheits-Story ohne belastbare Daten blenden ließen – eine Lektion in Due Diligence."
+    },
+    {
+     "id": "gewerbsteuer-berlin-rgr-haushalt-notlage-finanzen",
+     "why": "Horizont: Wirtschaftsweiser Truger plädiert für eine höhere Gewerbesteuer statt Kürzungen – eine Gegenposition zur üblichen Standortlogik, gut zum Prüfen eigener Annahmen."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Rüstungsindustrie in Deutschland, Finanzrisiken des KI-Booms und die politische Macht der Tech-Elite.",
+   "picks": [
+    {
+     "id": "ki-blase-tech-unternehmen-finanzsystem-platzen",
+     "why": "Zeigt, wie der KI-Wettlauf die Bilanzen der bisher soliden Tech-Giganten verändert und welche Risiken daraus für das Finanzsystem entstehen – passend zur aktuellen KI-Börsenwelle."
+    },
+    {
+     "id": "elbit-waffen-produktion-deutschland",
+     "why": "Elbit Systems baut Munitions- und Funkproduktion in Deutschland massiv aus: ein konkreter Blick darauf, wie Aufrüstung die Industrielandschaft verändert und wer daran beteiligt ist."
+    },
+    {
+     "id": "tech-bros-zu-viel-macht-regieren-kolonialismus-protest",
+     "why": "Horizont: Rechtsökonomin Katharina Pistor deutet die Machtansprüche von Thiel, Musk & Co. als koloniales Herrschaftsmodell – eine Gegenposition zum Vertrauen in Tech-Märkte."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Energiepreise, Industrie-Tarifkonflikt und die Frage, wie Superreichtum entsteht.",
+   "picks": [
+    {
+     "id": "spritpreisdeckel-beschlossen-bundesregierung-entlastung-tankstellen",
+     "why": "Analysiert den frisch beschlossenen Spritpreisdeckel: warum seine Konstruktion kaum Entlastung bringt und was das über Marktmacht im Kraftstoffhandel und Energiepreispolitik sagt."
+    },
+    {
+     "id": "tarifverhandlungen-autoindustrie-vw-metall-und-elektroindustrie-united-auto-workers",
+     "why": "Reallohnverluste im Metallabschluss, 50.000 Stellen bei VW auf der Kippe: Der Vergleich mit US-Autoarbeitern zeigt, wie Tarifpolitik Investitionen in der Industrie erzwingen kann."
+    },
+    {
+     "id": "vermogensteuer-superreiche-tech-oligarchen-paris-summit-umverteilung",
+     "why": "Horizont: Mazzucato argumentiert, dass Vermögensteuern zu spät ansetzen, und will die Marktregeln ändern, durch die Superreichtum entsteht – eine Gegenposition zur Marktgläubigkeit."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Rentenfinanzierung, KI-Investitionen und was die Bevölkerung vom Staat in der Krise erwartet.",
+   "picks": [
+    {
+     "id": "rentenreform-bundesregierung-rente-mit-63-abschlagsfreie-rente-kurzungen-generationen",
+     "why": "Zeigt, wie gekürzte Bundeszuschüsse den Rentenbeitragssatz treiben – wichtig, um die Generationendebatte und die eigene Altersvorsorgeplanung realistisch einzuordnen."
+    },
+    {
+     "id": "ki-kuenstliche-intelligenz-bundesregierung-investitionen-rechenzentren-aktien-wachstum",
+     "why": "Prüft anhand von Analysen, wem die Milliarden-Investitionen von Amazon, Nvidia & Co. in Deutschland nützen – relevant für Wachstumserwartungen und KI-lastige Depots."
+    },
+    {
+     "id": "umfrage-gen-z-demos-unterstutzung-starkerer-staat-gegen-krisen",
+     "why": "Horizont: Umfragedaten zeigen generationenübergreifend den Wunsch nach einem handlungsfähigeren Staat – eine Gegenperspektive zu marktliberalen Lösungen."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Löhne vs. Kapital: Lohnquote im Datenvergleich, Mitbestimmung bei Beratern und der Amazon-Streik.",
+   "picks": [
+    {
+     "id": "lohnquote-ungleichheit-einkommen-vergleich-deutschland-usa",
+     "why": "Datenvergleich USA–Deutschland: Warum Unternehmensgewinne den Löhnen davonlaufen – relevant für die Frage, woher Aktienrenditen kommen und wie lange das trägt."
+    },
+    {
+     "id": "mckinsey-betriebsraete-kuendigung-gewerkschaften",
+     "why": "Konkreter Fall aus der Beraterbranche: Wie Konzerne Betriebsratsgründungen abwehren und was das über Mitbestimmung in hochbezahlten Bürojobs verrät."
+    },
+    {
+     "id": "black-friday-amazon-streik-deutschland-verdi-union-busting",
+     "why": "Horizont: Kurze Nachricht zum Rekordstreik am umsatzstärksten Tag – die Beschäftigtenperspektive auf einen Konzern, den viele nur als Aktie kennen."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "note": "Energiepreise und Inflation, Sozialpolitik im EU-Wahlkampf und leise Kürzungen im Bundeshaushalt.",
+   "picks": [
+    {
+     "id": "ol-inflation-iran-ursachen-knappheit-ubergewinne-olkonzerne",
+     "why": "Zerlegt den Ölpreisanstieg in echte Knappheit und mögliche Übergewinne der Konzerne – hilfreicher Rahmen, um Energiepreise und Inflation im Winter einzuordnen."
+    },
+    {
+     "id": "spanien-wahl-pedro-sanchez-chancen-reichensteuer-mieten-sozialpolitik",
+     "why": "Spanien testet vor der Neuwahl Reichensteuer, höheren Mindestlohn und Mieterschutz – ein Lehrstück, ob Verteilungspolitik in der EU Wahlen gewinnt."
+    },
+    {
+     "id": "initiativen-vor-dem-aus-der-bund-spart-an-der-integration-vor-ort",
+     "why": "Horizont: Abseits der großen Haushaltsdebatte streicht der Bund ein Patenschaftsprogramm um 96 Prozent – was solche leisen Kürzungen vor Ort bedeuten."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "note": "Big Tech zwischen Rente und Profit, Kapitaldeckung im Realitätscheck, Bezahlbarkeit als Machtfrage",
+   "picks": [
+    {
+     "id": "camillelogeay-interview-rentenkommission-kapitaldeckung-risiken",
+     "why": "Ein Mitglied der Rentenkommission ordnet nüchtern Chancen und Risiken der Kapitaldeckung ein – passend zur laufenden Debatte um Altersvorsorgedepot und Frühstart-Rente."
+    },
+    {
+     "id": "varoufakis-technofeudalismus-rezension-cloud-kapital-big-tech-ki",
+     "why": "Die Rezension prüft Varoufakis’ These vom Cloud-Kapital und zeigt, dass hinter Big Tech Rechenzentren und klassische Profite stehen – relevant für die Bewertung von Tech-Schwergewichten."
+    },
+    {
+     "id": "bezahlbarkeit-schwesig-heil-spd-parteivorsitz-bundesvorsitz",
+     "why": "Horizont: Wie »Bezahlbarkeit« von Mamdani bis zum SPD-Vorsitz zum politischen Leitbegriff wird – und was das für die künftige Wirtschafts- und Sozialpolitik bedeutet."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "note": "Globale Steuerpolitik, Macht der Tech-Milliardäre und eine Gegenposition zur kapitalgedeckten Rente.",
+   "picks": [
+    {
+     "id": "piketty-un-vereinte-nationen-steuerkonvention-abstimmung-nairobi",
+     "why": "Piketty erklärt, was die in Nairobi verhandelte UN-Steuerkonvention für Konzern- und Milliardärsbesteuerung bedeutet – relevant für die künftige internationale Steuerordnung."
+    },
+    {
+     "id": "jayati-gosh-milliardaere-oligarchie-ki-medien-steuern",
+     "why": "Jayati Ghosh analysiert, wie wenige Milliardäre über KI, Medien und Steuern bestimmen – ein Blick auf Machtkonzentration, die auch Tech-Bewertungen und Regulierung prägt."
+    },
+    {
+     "id": "kapitalrente-okonomischegesetze-mackenroththeorem",
+     "why": "Gegenposition zur Aktienrente: Bontrup argumentiert mit dem Mackenroth-Theorem, dass auch Kapitaldeckung am Ende aus laufender Arbeit bezahlt wird – passend zur Debatte ums Altersvorsorgedepot."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "note": "Anleihemärkte, Industriepolitik für Dienste und die ökonomischen Kosten von Gewalt",
+   "picks": [
+    {
+     "id": "podcast~staatsanleihen-krise-adamtooze-podcast-video",
+     "why": "Adam Tooze ordnet den weltweiten Renditeanstieg bei Staatsanleihen ein – passender Hintergrund zur aktuellen Debatte um US-Treasuries und Fed."
+    },
+    {
+     "id": "mittelschicht-in-gefahr-industriepolitik-dienstleistungen-dani-rodrik-buch",
+     "why": "Dani Rodrik argumentiert, dass Reindustrialisierung die Mittelschicht nicht rettet, und skizziert eine Industriepolitik für Pflege, Handel und Dienste."
+    },
+    {
+     "id": "tage-gegen-gewalt-an-frauen-frauenhausplatze-kurzungen",
+     "why": "Horizont-Erweiterung: Asha Hedayati zeigt, dass Gewalt gegen Frauen ökonomische Ursachen hat und der Staat vor allem für die Folgekosten statt Prävention zahlt."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "note": "Staatsfinanzen unter Druck: EU-Fiskalregeln nach dem Rüstungsboom, Fondsrente à la Schweden und eine Care-Abgabe.",
+   "picks": [
+    {
+     "id": "aufruestung-fiskalregeln-eu-austeritaet-kuerzungen",
+     "why": "Heimberger zeigt, was passiert, wenn die EU-Ausnahmeregel für Verteidigung 2028 ausläuft: höhere Steuern oder Sozialkürzungen – wichtig für Haushalts- und Konjunkturausblick."
+    },
+    {
+     "id": "altersvorsorgedepot-schweden-deutschland-rente-fonds",
+     "why": "Archivstück zur laufenden Rentendebatte: Schwedens Prämienrente als Vorbild für das Altersvorsorgedepot – Kosten, Fondsauswahl und Staatsfonds im Vergleich."
+    },
+    {
+     "id": "feministische-haushaltspolitik-budget-fur-sorgearbeit-steuer-unternehmen",
+     "why": "Gegenposition zur üblichen Haushaltslogik: Pflege und Sorgearbeit als Grundlage aller Produktivität, finanziert über eine Abgabe auf Unternehmensgewinne."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "note": "Staatsfinanzen im Fokus: Sparkurs in Österreich, US-Anleihemarkt und der Staat als Klima-Akteur.",
+   "picks": [
+    {
+     "id": "osterreich-budgetpolitik-konsolidierung-sparpolitik",
+     "why": "Gleiche Ausgangslage, gegensätzliche Haushaltspolitik: Der Vergleich Österreich–Deutschland zeigt, wie Schuldenregeln und Konsolidierung Konjunktur und Investitionen prägen."
+    },
+    {
+     "id": "us-staatsanleihen-krise-fed-finanzministerium",
+     "why": "Katharina Pistor analysiert die Spannungen am US-Anleihemarkt und die Rolle von Fed und Finanzministerium – relevant für Zinsen, Renditen und Anlagerisiken."
+    },
+    {
+     "id": "cop31-gescheitert-un-verhandlungen-klima-klimaschutz",
+     "why": "Gegenposition zur Marktlogik: Mazzucato argumentiert nach der gescheiterten COP31, dass Klimaschutz handlungsfähige Staaten und öffentliche Beschaffung braucht."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "note": "Gaspreise im Winter, Nvidias Chef zwischen KI-Boom und Politik, dazu Care-Arbeit als Wirtschaftsfaktor.",
+   "picks": [
+    {
+     "id": "podcast~gaskrise-winter-heizen-katherina-reiche-energiekrise-video",
+     "why": "Ordnet ein, ob Reaktivierung von Kohle- und Ölkraftwerken eine Gaspreiskrise verhindern kann – relevant für Energiepreise, Inflation und Industrie im Winter."
+    },
+    {
+     "id": "nvidia-ceo-jensen-huang-tech-bro-ki-kunstliche-intelligenz",
+     "why": "Portrait des Mannes hinter dem wichtigsten Chip-Entwickler: Wie Huang politisch tickt, hilft, Risiken der KI-lastigen Indizes und ETFs besser einzuschätzen."
+    },
+    {
+     "id": "silvia-federici-interview-lohn-fur-hausarbeit-wages-for-housework",
+     "why": "Gegenperspektive: Federici erklärt, warum unbezahlte Sorge- und Pflegearbeit Wertschöpfung ist und Pflegeroboter keine Lösung – passend zur Pflegereform-Debatte."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "note": "Inflation und Währung, Arbeitskosten vs. Dividende, Lehren aus 1929 für heutige Börsenblasen",
+   "picks": [
+    {
+     "id": "turkische-geldpolitik-wahrung-ungleichheit-inflation",
+     "why": "Fallstudie zur türkischen Geldpolitik: wie Lira-Schwäche und Inflation Sparer in Gold treiben und Haushalte ohne Vermögen am härtesten treffen – Notenbankpolitik konkret."
+    },
+    {
+     "id": "vw-nullrunde-35-stunden-woche-tarifverhandlungen-ig-metall",
+     "why": "Kurz und aktuell: VW will Nullrunden und längere Arbeitszeiten, hält aber an der Dividende fest – relevant für die Bewertung von Industrieaktien und Lohnentwicklung."
+    },
+    {
+     "id": "borsencrash-1929-black-tuesday-great-depression",
+     "why": "Gegenperspektive zur Marktgläubigkeit: Der Text verknüpft den Crash von 1929 mit Vermögenskonzentration – ein historischer Prüfstein für die aktuelle Debatte über KI-Blasen."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "note": "KI als Wirtschaftsfaktor: Besteuerung, Börsenblase und Geschäftsmodelle ohne Eigentum.",
+   "picks": [
+    {
+     "id": "debatte-ki-steuer-besteuerung-tech-konzerne-wildberger-prien-vorschlag-pro-contra",
+     "why": "Pro und Contra zur KI-Steuer: Sollen Tech-Konzerne mehr zahlen, wenn KI Jobs ersetzt und die Sozialversicherung Beitragszahler verliert? Beide Seiten kompakt gegenübergestellt."
+    },
+    {
+     "id": "podcast~ki-bubble-crash-blase-adamtooze-video",
+     "why": "Adam Tooze erklärt, warum Aktienkurse trotz Krisen steigen und wie fragil der KI-Boom ist – passender Hintergrund zu Nvidia-Zahlen und dem anstehenden Anthropic-Börsengang."
+    },
+    {
+     "id": "gta-vi-gta6-playstation5-teuer-inflation-konsolen-rentenkapitalismus",
+     "why": "Horizont: Am Beispiel GTA VI zeigt der Text, wie Abo- und Mikrotransaktionsmodelle Konsumenten zu Dauerzahlern ohne Eigentum machen – Rentenkapitalismus im Alltag."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "note": "Bonität und Arbeitsrecht: neue Regeln für Score und Kündigungsschutz, dazu Geldschöpfung im Klimakontext.",
+   "picks": [
+    {
+     "id": "schufa-score-kritik-verbraucherrechte-bonitat-gerichtsverfahren",
+     "why": "Seit 20. November muss die Schufa ihre Score-Berechnung offenlegen. Der Text erklärt, wie der private Konzern Bonität bewertet und was das für Kredite bedeutet."
+    },
+    {
+     "id": "arbeitsmarktreform-arbeitsrecht-befristung-kuendigungsschutz-unternehmen-beschaeftigte",
+     "why": "Konkreter Überblick, was sich 2027 im Arbeitsrecht ändert: längere Befristungen, weniger Kündigungsschutz, Arbeitszeit – und wem die Reform nützt."
+    },
+    {
+     "id": "cop31-klilmakonferenz-finanzen-klimafinanzierung-geldschopfung",
+     "why": "Horizont: Statt Klimafinanzierung nur über Staatshaushalte zu denken, rückt der Text die Kreditschöpfung der Geschäftsbanken ins Zentrum – ein geldpolitischer Blick auf COP31."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "note": "KI-Börsengang und ETF-Risiken, Energiepreise im Gaswinter, globale Arbeitsstandards",
+   "picks": [
+    {
+     "id": "anthropic-borsengang-ipo-etfs-sparplane-gefahren",
+     "why": "17 Mrd. Dollar Quartalsumsatz gegen fast 900 Mrd. Zahlungszusagen außerhalb der Bilanz: relevant, weil Anthropic bald in breiten ETF-Sparplänen stecken dürfte."
+    },
+    {
+     "id": "der-grosse-hebel-preisdeckel-strom-gas-iberischer-mechanismus",
+     "why": "Passend zur drohenden Gaspreiskrise: wie der in Spanien und Portugal erprobte Iberische Mechanismus Strompreise gedeckelt hat und was er für Inflation bedeutet."
+    },
+    {
+     "id": "internationalen-arbeitsorganisation-ilo-soziale-gerechtigkeit-international",
+     "why": "Blick über den Markt hinaus: Jayati Ghosh zeigt, wie die ILO Arbeitsstandards zwischen Staaten, Arbeitgebern und Gewerkschaften aushandelt."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "note": "Wirtschaftsweisen-Gutachten, Arzneimittelkosten in der GKV und Frankreichs Wirtschaftskurs im Streit",
+   "picks": [
+    {
+     "id": "wirtschaftsweiser-achim-truger-jahresgutachten-wirtschaftsweisen-svr-haushalt",
+     "why": "Ratsmitglied Truger verteidigt das neue Jahresgutachten gegen Kritik – kompakte Einordnung, was der Sachverständigenrat zu Haushalt, Sondervermögen und Konjunktur empfiehlt."
+    },
+    {
+     "id": "pharma-gkv-spargesetz-gesundheit-lobby-industrie",
+     "why": "Analyse, warum das GKV-Spargesetz die Arzneimittelausgaben weitgehend ausspart – passend zur laufenden Debatte über Pflege- und Kassenfinanzierung, mit Blick auf Pharma-Margen und Aktionäre."
+    },
+    {
+     "id": "macrons-wirtschaftspolitik-autoritarer-liberalismus-proteste-frankreich",
+     "why": "Gegenposition: Ökonom Éric Berr zieht eine harte Bilanz von Macrons marktliberaler Reformpolitik und erklärt, warum sie Proteste und politische Polarisierung befeuert hat."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "note": "Energiepreise vor dem Winter, Dienstleistungen als Wachstumstreiber und eine Gegenrechnung zur Vergesellschaftung.",
+   "picks": [
+    {
+     "id": "podcast~nachste-gaspreiskrise-iran-krieg-winter-heizen-katherina-reiche-video",
+     "why": "Steigende Börsen-Gaspreise und halbvolle Speicher: Das Video ordnet ein, ob eine neue Gaspreiskrise droht – relevant für Inflation, Industrie und Zinsausblick."
+    },
+    {
+     "id": "wirtschaftswachstum-dienstleistungen-dienstleistungssektor-arbeitsplatze-revolution-arbeit",
+     "why": "Dani Rodrik argumentiert, dass Dienstleistungen die Industrie als Wachstumsmotor ablösen – und fragt, warum Löhne davon kaum profitieren. Wichtig für Produktivität und Arbeitsmarkt."
+    },
+    {
+     "id": "studie-vergesellschaftung-entschadigung-bezahlbar-tom-krebs-patrick-kaczmarczyk",
+     "why": "Gegenposition zur Marktlogik: Eine Studie rechnet vor, dass die Berliner Vergesellschaftung unter 16 Mrd. Euro bleibt und sich aus Mieten finanziert – Zahlen kritisch prüfen."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "note": "Haushalt 2027 in Zahlen, US-Wirtschaftspolitik nach den Midterms und Vermögensungleichheit im Norden",
+   "picks": [
+    {
+     "id": "bundeshaushalt-2027-kurzungen-frauen-cdu-spd-regierung",
+     "why": "Zerlegt die Kürzungen im Bundeshaushalt 2027 nach Betroffenen: 59 Prozent treffen Frauen. Konkrete Zahlen zu Sozialposten statt Schlagzeilen über Sparvolumen."
+    },
+    {
+     "id": "trump-usa-midterms-wirtschaftspolitik-demokraten-adam-tooze",
+     "why": "Adam Tooze ordnet ein, was ein geschwächter Trump für KI-Investitionen und Welthandel bedeutet – relevant für Marktausblick und Zölle diese Woche."
+    },
+    {
+     "id": "studie-skandinavien-ist-ein-bullerbu-fur-die-reichsten",
+     "why": "Gegenperspektive: Zucmans neue Studie zeigt, dass Superreiche in Schweden und Norwegen kaum Steuern zahlen – stellt das Bild vom nordischen Umverteilungsmodell infrage."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "note": "Steuern, KI-Rüstungsboom und eine gewerkschaftliche Sicht auf Preise und Löhne",
+   "picks": [
+    {
+     "id": "klingbeils-steuerreform-einkommensteuer-kalte-progression-nicht-ausgeglichen",
+     "why": "Kurze Datenanalyse zur Einkommensteuerreform: Die kalte Progression wird nicht ausgeglichen, bei 40.000 Euro fehlen real rund 190 Euro im Jahr – relevant für die eigene Netto-Planung."
+    },
+    {
+     "id": "ruestung-und-ki-palantir-openai-googlie-pentagon-vertrage",
+     "why": "Wie Pentagon-Verträge Palantir, OpenAI und Google zu Rüstungskonzernen machen – wichtig für die Einordnung von KI-Bewertungen und Tech-Klumpenrisiken im Depot."
+    },
+    {
+     "id": "podcast~antifaschistische-wirtschaftspolitik-buch-weber-fahimi-dgb-video",
+     "why": "Horizont: Isabella Weber und DGB-Chefin Yasmin Fahimi argumentieren für Preiseingriffe und starke Löhne statt Marktvertrauen – eine Gegenposition zur marktliberalen Sicht."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-15",
+   "note": "Europas Wachstumsstrategie, wer am digitalen Bezahlen verdient, und eine Grundsatzkritik am Ökonomie-Mainstream.",
+   "picks": [
+    {
+     "id": "europa-wettbewerb-china-usa-ki-wachstum-wirtschaft",
+     "why": "Dani Rodrik skizziert, wie Europa zwischen China und den USA mit eigener Wachstums- und Produktivitätsstrategie bestehen kann – relevant für Industrie- und Standortausblick."
+    },
+    {
+     "id": "digitalisierung-geld-abschaffung-bargeld-wer-profitiert",
+     "why": "Interview mit Soziologin Barbara Brandl: wer an Kartengebühren und Bezahlapps verdient und warum Bargeld als Infrastruktur zählt – passt zur aktuellen Debatte um den digitalen Euro."
+    },
+    {
+     "id": "mainstream-okonomik-neoklassik-keynes-keynesianismus",
+     "why": "Horizont: James K. Galbraith argumentiert, der Mainstream-Ökonomik fehle ein theoretischer Kern, und stellt Keynes und Minsky dagegen – Gegenposition zur Marktgläubigkeit."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "note": "Geld & Souveränität, Pflegefinanzierung und Märkte gegen Wählerwillen.",
+   "picks": [
+    {
+     "id": "digitaler-euro-us-dollar-banken-zentralbank",
+     "why": "EZB, Stablecoins und Dollar-Abhängigkeit: Warum der digitale Euro ohne eigene Zahlungsinfrastruktur Europa nicht unabhängiger macht – Geldpolitik trifft Geopolitik."
+    },
+    {
+     "id": "pflegereform-kurzungen-pflegekrise-pflegegeld-spd-cdu",
+     "why": "Was das Pflegeneuordnungsgesetz für Pflegefinanzierung und Pflegeversicherung bedeutet und wer die Kürzungen trägt – zentral für Sozialversicherung und Gesundheitsökonomie."
+    },
+    {
+     "id": "lula-brasilien-gewonnen-wahl-markte-borse-sparprogramm",
+     "why": "Gegenperspektive zur Marktgläubigkeit: Nach Lulas Wahlsieg fiel die Börse um 13,9 Prozent – wie Finanzmärkte Sparprogramme erzwingen, die Wähler abgelehnt haben."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "note": "Schwerpunkt Finanzmärkte und Pharma – plus eine Gegenposition zum Thema Vermögensaufbau.",
+   "picks": [
+    {
+     "id": "podcast~nachste-schuldenkrise-finanzkrise-frankreich-usa-anleihen-renditen",
+     "why": "Finanzmärkte kompakt als Video: Adam Tooze ordnet steigende Anleiherenditen in Frankreich und den USA ein und was der KI-Boom damit zu tun hat – relevant für jedes Anleihe- und Aktiendepot."
+    },
+    {
+     "id": "mamdani-forschung-unternehmen-gewinne",
+     "why": "Pharma & Forschung: Wer finanziert Innovation wie bei BioNTech, und wer bekommt die Gewinne? Eine Perspektive auf das Geschäftsmodell der Branche, die man aus Unternehmenssicht selten hört."
+    },
+    {
+     "id": "fruhstart-kapitalrente-kritik-borse-aktienrente",
+     "why": "Horizont-Erweiterung: Christoph Butterwegge kritisiert Frühstart- und Kapitalrente als Börsen-Booster. Eine bewusste Gegenposition zum eigenen Vermögensaufbau mit Aktien – gut, um die eigenen Argumente zu prüfen."
+    }
+   ]
+  }
+ ]
 }
