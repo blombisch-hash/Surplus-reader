@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-15T05:44:28Z",
+ "updated": "2026-12-16T05:44:29Z",
  "days": [
+  {
+   "date": "2026-12-16",
+   "note": "Steuerwettbewerb der Kommunen, KI-Blase an der Wall Street und Kaleckis Machtanalyse.",
+   "picks": [
+    {
+     "id": "gewerbesteuer-oasen-hebesatz-hoher-wettbewerb-kommunen-steuervermeidung",
+     "why": "Ab 2027 gilt ein Mindesthebesatz von 280 Prozent. Der Blick in die Kommunen zeigt mit Zahlen, warum das Steuergefälle und Gewinnverlagerung trotzdem bleiben."
+    },
+    {
+     "id": "podcast~wallstreet-bigtech-zweifel-wann-platz-die-finanzblase-crash-ki-adamtooze-video",
+     "why": "Adam Tooze analysiert, warum Investoren an Google, Meta und Oracle zweifeln – passend zur aktuellen Debatte um eine KI-Blase und Risiken für breite Aktienportfolios."
+    },
+    {
+     "id": "michal-kalecki-vollbeschaeftigung-macht-theorie",
+     "why": "Horizont-Erweiterung: Kaleckis Theorie erklärt Investitionen und Vollbeschäftigung über Machtverhältnisse statt Marktgleichgewicht – eine Gegenperspektive zur Standardökonomik."
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "note": "Sparpolitik in Geschichte und Gegenwart: Brüning-Lehren, Pflegefinanzierung und ökonomische Ungleichheit.",
