@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-16T05:44:29Z",
+ "updated": "2026-12-17T05:44:17Z",
  "days": [
+  {
+   "date": "2026-12-17",
+   "note": "Ifo-Prognose im Faktencheck, Rentendebatte gegen den Strich und ein Blick auf unsichtbare Arbeit.",
+   "picks": [
+    {
+     "id": "clemens-fuest-ifo-weihnachtsvorlesung-demografie-wachstum",
+     "why": "Prüft die Ifo-Wachstumsprognose für 2028 an den eigenen Zahlen: Der Rückgang geht auf Kalendereffekte zurück, nicht auf Demografie – lehrreich für das Lesen von Konjunkturprognosen."
+    },
+    {
+     "id": "rentendebatte-generationengerechtigkeit-scheinheilig-rentenreform-rente-mit-63",
+     "why": "Ex-Wirtschaftsweiser Achim Truger hält dagegen, dass die Rentenreform die Jungen benachteilige, und zeigt, welche Verteilungsfragen die Debatte ausblendet."
+    },
+    {
+     "id": "gebaudereinigung-reinigungskrafte-ungleichheit-arbeit-bezahlbarkeit",
+     "why": "Horizont: Interview mit einer Reinigungsleiterin über Löhne, Arbeitsdruck und Wertschätzung in einer Branche, ohne die kein Büro und keine Klinik funktioniert."
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "note": "Steuerwettbewerb der Kommunen, KI-Blase an der Wall Street und Kaleckis Machtanalyse.",
