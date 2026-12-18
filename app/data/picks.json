@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-17T05:44:17Z",
+ "updated": "2026-12-18T05:44:31Z",
  "days": [
+  {
+   "date": "2026-12-18",
+   "note": "Wirtschaftspolitik konkret: AfD-Minister Kurth, Arbeitsmigration als Fachkräftefrage, Grenzen von Staatseigentum.",
+   "picks": [
+    {
+     "id": "afd-regierung-sachsen-anhalt-peter-kurth-wirtschaft-kurzungen-haushaltssperre",
+     "why": "Porträt des neuen Wirtschaftsministers in Sachsen-Anhalt: Was seine Berufung über den realen wirtschaftspolitischen Kurs der AfD zwischen Haushaltssperre und Kürzungen verrät."
+    },
+    {
+     "id": "migration-anwerbeabkommen-turkei-integration",
+     "why": "Seit den Anwerbeabkommen prägt Migration den Arbeitsmarkt. Der Text zeigt, welche Probleme bei Fachkräftemangel, Demografie und Integration seit Jahrzehnten ungelöst sind."
+    },
+    {
+     "id": "mariana-mazzucato-oeffentliche-kontrolle-privatisierung-verstaatlichung",
+     "why": "Gegenposition zur Marktgläubigkeit: Mazzucato argumentiert am britischen Beispiel, dass Verstaatlichung allein nichts bringt, wenn der Staat keine echte Steuerung übernimmt."
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "note": "Ifo-Prognose im Faktencheck, Rentendebatte gegen den Strich und ein Blick auf unsichtbare Arbeit.",
