@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-18T05:44:31Z",
+ "updated": "2026-12-19T05:44:27Z",
  "days": [
+  {
+   "date": "2026-12-19",
+   "note": "Schuldenspielraum der Staaten, Arbeitsmarkt am Rand und ökonomischer Lesestoff zum Jahresende.",
+   "picks": [
+    {
+     "id": "lieferdienste-ausbeutung-lieferando-wolt-ubereats-subunternehmen-arbeit-migration",
+     "why": "Zeigt am Beispiel Lieferdienste, wie Subunternehmerketten Löhne und Arbeitsstandards drücken – ein konkreter Blick auf die Strukturen am unteren Ende des Arbeitsmarkts."
+    },
+    {
+     "id": "weihnachten-buchtipps-wirtschaft-okonomik-vwl-feiertage-bpcher-des-jahres",
+     "why": "Fünf ausgewählte Wirtschaftsbücher des Jahres als Leseliste für die Feiertage – schneller Überblick, welche ökonomischen Debatten 2026 geprägt haben."
+    },
+    {
+     "id": "frankreich-melenchon-schulden-streichen-swap-proteste",
+     "why": "Gegenposition zur Marktlogik: Varoufakis erklärt, wie Frankreich seine Staatsschulden ohne harte Kürzungen abbauen könnte – relevant für Anleihen und Zinsrisiken."
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "note": "Wirtschaftspolitik konkret: AfD-Minister Kurth, Arbeitsmigration als Fachkräftefrage, Grenzen von Staatseigentum.",
