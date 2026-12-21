@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-20T05:44:20Z",
+  "updated": "2026-12-21T05:44:25Z",
   "days": [
+    {
+      "date": "2026-12-21",
+      "note": "Bezahlbarkeit und öffentliche Kosten: Wohnungsmarkt, Finanzierung des ÖPNV und Ökonomie der EU-Grenzpolitik.",
+      "picks": [
+        {
+          "id": "wohnungslosigkeit-obdachlosigkeit-wohnkrise-bezahlbarkeit",
+          "why": "Neu seit gestern: Über eine Million Wohnungslose – der Text führt das auf Mieten und fehlende Sozialwohnungen zurück und zeigt, wo die Wohnungspolitik als Wirtschaftspolitik versagt."
+        },
+        {
+          "id": "der-grosse-hebel-arbeitgeberbeitrag-fur-den-opnv",
+          "why": "Kurzer, konkreter Reformvorschlag aus dem neuen Heft: Wie eine Arbeitgeberabgabe den Nahverkehr günstiger und besser finanzieren könnte – relevant für Pendler und Lohnnebenkosten."
+        },
+        {
+          "id": "lesbos-vastria-lager-eu-kosten",
+          "why": "Horizont-Erweiterung: Reportage über das neue EU-Lager auf Lesbos und die Frage, welche Rüstungs- und Baukonzerne an der europäischen Grenzpolitik verdienen."
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "note": "Pflegefinanzierung unter Spardruck, Migration und Löhne im Video, Planung statt Markt als Gegenposition.",
