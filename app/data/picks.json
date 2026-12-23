@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-22T05:44:41Z",
+  "updated": "2026-12-23T05:44:30Z",
   "days": [
+    {
+      "date": "2026-12-23",
+      "note": "US-Zinsen und Inflation, Jobeffekte der Kapitalrente, Wirtschaftserfolge aus aller Welt.",
+      "picks": [
+        {
+          "id": "okonom-inflation-usa-aket-bezahlbarkeit-us-kongress-aussehen",
+          "why": "James K. Galbraith argumentiert, dass die Zinserhöhungen der Fed seit vier Jahren nicht gegen die Inflation wirken, und sieht den Kongress am Zug. Zugespitzte These zu Zinsen und Geldpolitik."
+        },
+        {
+          "id": "wsi-kapitalrente-wachstum-arbeitsplatze",
+          "why": "Archivstück zur laufenden Rentendebatte: Laut einer WSI-Analyse könnte die geplante Kapitaldeckung hunderttausende Jobs kosten. Der Text nennt auch andere Wege, die Rente zu stabilisieren."
+        },
+        {
+          "id": "good-news-s12-gute-nachrichten-wirtschaft",
+          "why": "Horizont-Erweiterung: Beispiele für wirtschaftliche Erfolge weltweit, vom Klima über die Besteuerung von Superreichen bis zur Kultur. Ein Gegengewicht zu den üblichen Krisenthemen."
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "note": "Tarifbindung und Sonderzahlungen, Theorie hinter der Geldpolitik, Weihnachten aus ökonomischer Sicht.",
