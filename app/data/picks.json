@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-24T05:44:14Z",
+  "updated": "2026-12-25T05:44:24Z",
   "days": [
+    {
+      "date": "2026-12-25",
+      "note": "Zinsen als Mittel gegen Inflation, Streit um Sozialkürzungen und die Ökonomie des Schenkens.",
+      "picks": [
+        {
+          "id": "hohere-zinsen-dammen-die-heutige-inflation-nicht-ein",
+          "why": "Archivstück vom Juni, passend zur jüngsten Fed-Zinserhöhung: Carolina Alves argumentiert, warum höhere Zinsen gegen die aktuelle Inflation nicht helfen und Notenbanken trotzdem unter Zugzwang stehen."
+        },
+        {
+          "id": "weihnachten-christentum-armut-cdu-gaza",
+          "why": "Meinungsstark zur Sozial- und Haushaltspolitik: Patrick Kaczmarczyk misst Sozialkürzungen und den Umgang mit Geflüchteten am christlichen Anspruch der CDU."
+        },
+        {
+          "id": "weihnachten-und-die-okonomie-des-schenkens",
+          "why": "Horizont-Erweiterung zum Feiertag: Max Hauser betrachtet die Gabe als eigene Form des Wirtschaftens und zeigt, wie Machtverhältnisse auch Geschenke prägen."
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "note": "Fiskalregeln und Investitionen, Japan und Deutschland im Vergleich, Streit um das Eigentum an KI.",
