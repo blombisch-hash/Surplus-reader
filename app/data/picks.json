@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-25T05:44:24Z",
+  "updated": "2026-12-26T05:44:31Z",
   "days": [
+    {
+      "date": "2026-12-26",
+      "note": "Wer in die Rentenkasse einzahlt, was Zölle der Industrie bringen und ein prominenter Kritiker des KI-Hypes.",
+      "picks": [
+        {
+          "id": "beamte-in-rentenkasse-einzahlen-rentenreform",
+          "why": "Neu zur Rentenreform: Maximilian Waclawczyk argumentiert, warum Beamte in die gesetzliche Rente gehören und wieso das getrennte System Beschäftigte gegeneinander ausspielt."
+        },
+        {
+          "id": "zolle-eu-gegen-china-kritik-kill-switch-automobilindustrie",
+          "why": "Archivstück vom Oktober zu Industrie und Handelspolitik: Simon Zeise fragt, ob EU-Zölle gegen China der deutschen Autoindustrie helfen und was Europa von China übernehmen sollte."
+        },
+        {
+          "id": "ki-economist-daron-acemoglu-kritik-demokratie-kampagne",
+          "why": "Horizont-Erweiterung aus dem Archiv, passend zur aktuellen KI-Debatte: Daniel Stähr über Daron Acemoğlu, seine Kritik an einer KI für die Reichsten und den Streit mit dem Economist."
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "note": "Zinsen als Mittel gegen Inflation, Streit um Sozialkürzungen und die Ökonomie des Schenkens.",
