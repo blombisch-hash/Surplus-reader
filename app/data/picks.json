@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-26T05:44:31Z",
+  "updated": "2026-12-27T05:44:18Z",
   "days": [
+    {
+      "date": "2026-12-27",
+      "note": "Vertrauen in US-Anleihen, KI und Arbeitsmarkt, Europas Abhängigkeit von Big Tech.",
+      "picks": [
+        {
+          "id": "us-anleihen-krise-anleiheruckkaufe-trump-irankrieg",
+          "why": "Archivstück vom August, passend zur jüngsten Fed-Zinserhöhung: Simon Zeise beschreibt, warum Investoren das Vertrauen in US-Anleihen verlieren und welche Rolle Irankrieg und Big-Tech-Blase spielen."
+        },
+        {
+          "id": "podcast~macht-ki-uns-alle-arbeitslos-video",
+          "why": "Video aus dem Archiv zur laufenden KI-Debatte: Adam Tooze ordnet das düstere Szenario der »Zentralbank der Zentralbanken« ein und analysiert, was KI für den Arbeitsmarkt bedeuten würde."
+        },
+        {
+          "id": "tech-abhangigkeit-reduzieren-staaten-microsoft-ausfall-ausbeutung-wissen",
+          "why": "Neu und Horizont-Erweiterung: Cecilia Rikap kritisiert die Milliarden, die Staaten an Microsoft, Amazon und Google zahlen, und plädiert für eine eigene, staatlich aufgebaute KI."
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "note": "Wer in die Rentenkasse einzahlt, was Zölle der Industrie bringen und ein prominenter Kritiker des KI-Hypes.",
