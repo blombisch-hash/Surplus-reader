@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-27T05:44:18Z",
+  "updated": "2026-12-28T05:44:21Z",
   "days": [
+    {
+      "date": "2026-12-28",
+      "note": "Vermögen im Fokus: Wohneigentum und Erbe, Börse gegen Konjunktur, Porträt des Ex-Nvidia-Chefs.",
+      "picks": [
+        {
+          "id": "wohnen-eigentum-ungleichheit-erben",
+          "why": "Neu: Julia Dagg zeigt, dass beim Wohnungskauf junger Menschen in Deutschland oft das Erbe entscheidet und nicht die eigene Arbeit. Relevant für die Frage, wie Vermögensaufbau gelingt."
+        },
+        {
+          "id": "dax-aktien-vermogen-reichtum-ungleichheit-bip",
+          "why": "Archivstück vom Januar, passend zum Börsenjahresende: Stephan Kaufmann geht der Frage nach, warum es an der Börse bergauf geht, obwohl die deutsche Wirtschaft in der Krise steckt."
+        },
+        {
+          "id": "ex-nvidia-ceo-jensen-huang-tech-bro-ki-kunstliche-intelligenz",
+          "why": "Horizont-Erweiterung vom November: Das Porträt von Jensen Huang fragt nicht nach Nvidias Kurs, sondern danach, wie der Ex-Chef des wichtigsten Chip-Entwicklers politisch tickt."
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "note": "Vertrauen in US-Anleihen, KI und Arbeitsmarkt, Europas Abhängigkeit von Big Tech.",
