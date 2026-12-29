@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-28T05:44:21Z",
+  "updated": "2026-12-29T05:44:28Z",
   "days": [
+    {
+      "date": "2026-12-29",
+      "note": "Streit um Arbeitszeit, ein Pharmavermögen im Porträt und die Grenzen des CO₂-Preises.",
+      "picks": [
+        {
+          "id": "oekonomisches-unwort-des-jahres-lifestyle-teilzeit-merz-arbeitszeit",
+          "why": "Neu: Daniel Stähr nimmt den Kampfbegriff »Lifestyle-Teilzeit« auseinander, mit dem der Kanzler die Arbeitszeitdebatte geprägt hat. Relevant für die Diskussion um Arbeitsmarkt und Carearbeit."
+        },
+        {
+          "id": "jungster-milliardar-200-jahre-altes-vermogen",
+          "why": "Archivporträt vom Februar: Das Vermögen des jüngsten Milliardärs der Welt stammt aus einem Pharmaunternehmen. Der Text folgt den Spuren des Familienerbes bis in den Finanzmarkt."
+        },
+        {
+          "id": "europaeischer-co2-preis-kritik-erhohung-emissionshandel",
+          "why": "Horizont, Archiv vom Oktober: Justus Henze sieht den CO₂-Preis in der Sackgasse, weil er Industrie und Verbraucher belastet. Eine Gegenposition zum Vertrauen in Marktinstrumente."
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "note": "Vermögen im Fokus: Wohneigentum und Erbe, Börse gegen Konjunktur, Porträt des Ex-Nvidia-Chefs.",
