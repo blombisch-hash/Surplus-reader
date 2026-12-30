@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-29T05:44:28Z",
+  "updated": "2026-12-30T05:44:30Z",
   "days": [
+    {
+      "date": "2026-12-30",
+      "note": "Jahresrückblick auf die Bezahlbarkeit, Risiken bei Private Credit und die Kosten der Pflege.",
+      "picks": [
+        {
+          "id": "privatecredit-privateequity-finanzkrise-schattenbanken",
+          "why": "Archivstück von 2025: Warum Kredite außerhalb des Bankensektors zum Auslöser einer Finanzkrise werden könnten. Hilft, Risiken im Finanzsystem einzuordnen."
+        },
+        {
+          "id": "pflegereform-bundesregierung-kritik-eigenanteile-durchschnitt",
+          "why": "Archivstück vom Mai: Ein Heimplatz kostete da im Schnitt 3387 Euro im Monat. Der Text kritisiert die Reformpläne und fragt, wer sich Pflege künftig leisten kann."
+        },
+        {
+          "id": "mamdani-siegmund-bezahlbarkeit-antifaschistische-wirtschaftspolitik-2026",
+          "why": "Neu und Horizont-Erweiterung: Der Jahresrückblick verbindet die Wahlen in New York und Sachsen-Anhalt über das Thema Bezahlbarkeit und zieht Lehren für die Wirtschaftspolitik."
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "note": "Streit um Arbeitszeit, ein Pharmavermögen im Porträt und die Grenzen des CO₂-Preises.",
