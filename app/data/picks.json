@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-30T05:44:30Z",
+  "updated": "2026-12-31T05:44:28Z",
   "days": [
+    {
+      "date": "2026-12-31",
+      "note": "Zum Jahreswechsel: Wachstumsstrategie statt Reformdruck, Risiken der KI-Blase und Gemeingüter als dritter Weg.",
+      "picks": [
+        {
+          "id": "merz-neujahrsansprache-frage-des-geldes-achimtruger-wirtschaftsweise",
+          "why": "Neu: Der Wirtschaftsweise Achim Truger skizziert, was statt weiterer schmerzhafter Reformen nötig wäre – eine Strategie für Wachstum und soziale Gerechtigkeit."
+        },
+        {
+          "id": "ki-blase-revolution-arbeit-tooze",
+          "why": "Archivstück vom Februar: Platzt die KI-Blase, droht ein Börsencrash; platzt sie nicht, folgt ein Experiment mit offenem Ausgang. Beide Szenarien zählen für den Ausblick auf 2027."
+        },
+        {
+          "id": "elinor-ostrom-portrait-okonomin-das-gluck-der-allmende",
+          "why": "Horizont-Erweiterung vom Oktober: Porträt der ersten Wirtschaftsnobelpreisträgerin. Elinor Ostrom widerlegte die Tragödie der Allmende – eine Gegenposition zur Marktgläubigkeit."
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "note": "Jahresrückblick auf die Bezahlbarkeit, Risiken bei Private Credit und die Kosten der Pflege.",
