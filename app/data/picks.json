@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-31T05:44:28Z",
+  "updated": "2027-01-01T05:44:30Z",
   "days": [
+    {
+      "date": "2027-01-01",
+      "note": "Ausblick auf 2027: Arbeit und Stress, Wachstumspolitik statt Reformen und Migration als Wirtschaftsfaktor.",
+      "picks": [
+        {
+          "id": "vorsatz-fur-2027-die-verhaltnisse-optimieren",
+          "why": "Neu: Merz will mehr Arbeit, viele Menschen wollen 2027 vor allem weniger Stress. Der Text fragt, was sich dafür jenseits guter Vorsätze an den Verhältnissen ändern müsste."
+        },
+        {
+          "id": "reformen-kritik-merz-bundesregierung-wachstum-wirtschaftswachstum-stagnation",
+          "why": "Archiv, passend zur Reformdebatte: Peter Bofinger argumentiert, dass Investitionen, Wohnungsbau und technologischer Wandel der Wirtschaft mehr helfen als Reformen."
+        },
+        {
+          "id": "editorial-die-ungleichheit-der-migration-surplus-12",
+          "why": "Horizont: Das Editorial zu Heft 12 betrachtet Migration als Verteilungsfrage – grenzenlose Freiheit für die Reichsten, Abschottung für andere – und als Stütze der Wirtschaft."
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "note": "Zum Jahreswechsel: Wachstumsstrategie statt Reformdruck, Risiken der KI-Blase und Gemeingüter als dritter Weg.",
