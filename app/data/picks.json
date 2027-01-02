@@ -1,6 +1,24 @@
 {
-  "updated": "2027-01-01T05:44:30Z",
+  "updated": "2027-01-02T05:44:38Z",
   "days": [
+    {
+      "date": "2027-01-02",
+      "note": "Altersvorsorge am Kapitalmarkt, der Streit um KI-Produktivität und eine Jahresbilanz aus New York.",
+      "picks": [
+        {
+          "id": "private-altersvorsorge-finanzmarkt-kapitalmarkt",
+          "why": "Archiv, passend zur Rentendebatte: Stephan Kaufmann fragt, wer an der privaten Altersvorsorge verdient, und sieht vor allem den Finanzmarkt als Gewinner."
+        },
+        {
+          "id": "ki-produktivitat-cloud-kapitalismus",
+          "why": "Archiv: Steigert KI wirklich die Produktivität? Yanis Varoufakis erklärt den Zusammenhang von Cloud-Kapital und schrumpfenden Arbeitsmärkten."
+        },
+        {
+          "id": "mamdani-jahresbilanz-politik-erfolge-new-york",
+          "why": "Neu, Horizont: Daniel Stähr zieht nach einem Jahr Bilanz, was Zohran Mamdani als Bürgermeister New Yorks erreicht hat und was nicht."
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "note": "Ausblick auf 2027: Arbeit und Stress, Wachstumspolitik statt Reformen und Migration als Wirtschaftsfaktor.",
